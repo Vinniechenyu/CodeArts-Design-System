@@ -1,4 +1,4 @@
-# 码道 Client & Web 设计系统 v1.3
+# 码道 Desktop & Web 设计系统 v1.3
 
 面向 **Agent 工作台** 的设计系统：独立客户端与 Web 端共享同一套 Token、状态模型与组件语义。
 

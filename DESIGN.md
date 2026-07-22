@@ -1,6 +1,6 @@
 ---
 version: 1.3
-name: "码道 Client & Web"
+name: "码道 Desktop & Web"
 description: "码道独立客户端与 Web 端设计系统。中性灰承载界面层级，紫色只承载品牌与活动态；Light / Dark 双主题共享同一套阶数语义。"
 colors:
   # ── 机器可读语义别名：组件只引用这一层 ──────────────────
@@ -1022,7 +1022,7 @@ palette:
   dark-red-1000: "{colors.dark-red-1000}"
 ---
 
-# 码道 Client & Web 设计系统
+# 码道 Desktop & Web 设计系统
 
 ## 设计定位
 
