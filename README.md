@@ -2,7 +2,9 @@
 
 面向 **Agent 工作台** 的设计系统：独立客户端与 Web 端共享同一套 Token、状态模型与组件语义。
 
-> 先打开 **`design-system.html`** —— 双击即可，无需安装任何东西。
+> **在线查看**：<https://vinniechenyu.github.io/CodeArts-Design-System/>
+> **本地查看**：双击 **`design-system.html`**，无需安装任何东西。
+>
 > 它是整套系统的可视化目录，并内置**实时对比度核检**（切换主题会重算）。
 
 ---
