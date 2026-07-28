@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>码道 Desktop &amp; Web · 设计系统 v1.3</title>
+<title>码道 Desktop &amp; Web · 设计系统 v1.4</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-:root,[data-theme="light"]{--gray-100:#f5f5f5;--gray-200:#ebebeb;--gray-300:#e0e0e0;--gray-400:#d6d6d6;--gray-500:#c2c2c2;--gray-600:#a3a3a3;--gray-700:#8f8f8f;--gray-800:#6e6e6e;--gray-900:#4d4d4d;--gray-1000:#171717;--blue-100:#eef4ff;--blue-200:#dfeaff;--blue-300:#cadcfd;--blue-400:#a5c4fa;--blue-500:#6d9df3;--blue-600:#2f6fe4;--blue-700:#1a56c4;--blue-800:#14479f;--blue-900:#0f3a80;--blue-1000:#06214a;--purple-100:#f6f2fe;--purple-200:#efe9fd;--purple-300:#e7dcfd;--purple-400:#d6c4fa;--purple-500:#b694f5;--purple-600:#834df0;--purple-700:#6f3cd8;--purple-800:#5b2fb4;--purple-900:#4a2593;--purple-1000:#2a1256;--green-100:#eaf7ee;--green-200:#dcf1e3;--green-300:#c8e9d4;--green-400:#a2d9b6;--green-500:#6dc48c;--green-600:#38a862;--green-700:#17864a;--green-800:#127040;--green-900:#0e5c34;--green-1000:#052b18;--amber-100:#fff7e6;--amber-200:#ffefcc;--amber-300:#fce4ac;--amber-400:#f5ce7a;--amber-500:#e8ac3c;--amber-600:#c9820a;--amber-700:#a66300;--amber-800:#8f5400;--amber-900:#7a4500;--amber-1000:#351c00;--red-100:#fef0f0;--red-200:#fde3e4;--red-300:#fbd1d3;--red-400:#f5aeb2;--red-500:#ec7a80;--red-600:#de3b45;--red-700:#c41f2c;--red-800:#a81826;--red-900:#8e1420;--red-1000:#3d060d;--alpha-100:#0000000d;--alpha-200:#00000014;--alpha-300:#0000001a;--alpha-400:#00000024;--alpha-500:#00000036;--alpha-600:#0000004d;--alpha-700:#00000070;--alpha-800:#0000008f;--alpha-900:#000000b3;--alpha-1000:#000000e8;--bg-100:#ffffff;--bg-200:#fafafa}
-[data-theme="dark"]{--gray-100:#212121;--gray-200:#262626;--gray-300:#2e2e2e;--gray-400:#383838;--gray-500:#454545;--gray-600:#5c5c5c;--gray-700:#7a7a7a;--gray-800:#a1a1a1;--gray-900:#c2c2c2;--gray-1000:#f5f5f5;--blue-100:#0e1a2e;--blue-200:#13233c;--blue-300:#182d4c;--blue-400:#1f3c66;--blue-500:#2c5490;--blue-600:#3f77cc;--blue-700:#4a8ae8;--blue-800:#6ba3f0;--blue-900:#9cc4f8;--blue-1000:#d3e4fd;--purple-100:#1e1430;--purple-200:#261a3c;--purple-300:#2f2049;--purple-400:#3d2a5e;--purple-500:#533b7d;--purple-600:#834df0;--purple-700:#7b45e5;--purple-800:#8f61ea;--purple-900:#c4a9fb;--purple-1000:#e4d7fe;--green-100:#0e2318;--green-200:#133020;--green-300:#193f2a;--green-400:#22553a;--green-500:#2f7350;--green-600:#3e9c6c;--green-700:#4fc183;--green-800:#66d097;--green-900:#8fe3b4;--green-1000:#c8f3da;--amber-100:#2a1c08;--amber-200:#38260c;--amber-300:#483111;--amber-400:#5f4218;--amber-500:#825a20;--amber-600:#b37c2a;--amber-700:#e0a03a;--amber-800:#f0b45c;--amber-900:#f5c67f;--amber-1000:#fbe4be;--red-100:#2c1214;--red-200:#3b181b;--red-300:#4c1f23;--red-400:#63292e;--red-500:#86383f;--red-600:#b54952;--red-700:#e05a66;--red-800:#ee7a83;--red-900:#f49ba1;--red-1000:#fbd2d5;--alpha-100:#ffffff0d;--alpha-200:#ffffff14;--alpha-300:#ffffff1a;--alpha-400:#ffffff24;--alpha-500:#ffffff36;--alpha-600:#ffffff4d;--alpha-700:#ffffff70;--alpha-800:#ffffff8f;--alpha-900:#ffffffb3;--alpha-1000:#ffffffe8;--bg-100:#1c1c1c;--bg-200:#171717}
+:root,[data-theme="light"]{--gray-100:#f5f5f5;--gray-200:#ebebeb;--gray-300:#e0e0e0;--gray-400:#d6d6d6;--gray-500:#c2c2c2;--gray-600:#a3a3a3;--gray-700:#8f8f8f;--gray-800:#6e6e6e;--gray-900:#4d4d4d;--gray-1000:#171717;--blue-100:#eef4ff;--blue-200:#dfeaff;--blue-300:#cadcfd;--blue-400:#a5c4fa;--blue-500:#6d9df3;--blue-600:#2f6fe4;--blue-700:#1a56c4;--blue-800:#14479f;--blue-900:#0f3a80;--blue-1000:#06214a;--purple-100:#f6f2fe;--purple-200:#efe9fd;--purple-300:#e7dcfd;--purple-400:#d6c4fa;--purple-500:#b694f5;--purple-600:#834df0;--purple-700:#6f3cd8;--purple-800:#5b2fb4;--purple-900:#4a2593;--purple-1000:#2a1256;--green-100:#eaf7ee;--green-200:#dcf1e3;--green-300:#c8e9d4;--green-400:#a2d9b6;--green-500:#6dc48c;--green-600:#38a862;--green-700:#17864a;--green-800:#127040;--green-900:#0e5c34;--green-1000:#052b18;--amber-100:#fff7e6;--amber-200:#ffefcc;--amber-300:#fce4ac;--amber-400:#f5ce7a;--amber-500:#e8ac3c;--amber-600:#c9820a;--amber-700:#a66300;--amber-800:#8f5400;--amber-900:#7a4500;--amber-1000:#351c00;--red-100:#fef0f0;--red-200:#fde3e4;--red-300:#fbd1d3;--red-400:#f5aeb2;--red-500:#ec7a80;--red-600:#de3b45;--red-700:#c41f2c;--red-800:#a81826;--red-900:#8e1420;--red-1000:#3d060d;--alpha-100:#0000000d;--alpha-200:#00000014;--alpha-300:#0000001a;--alpha-400:#00000024;--alpha-500:#00000036;--alpha-600:#0000004d;--alpha-700:#00000070;--alpha-800:#0000008f;--alpha-900:#000000b3;--alpha-1000:#000000e8;--bg-100:#ffffff;--bg-200:#fafafa;--surface-glass:rgba(255, 255, 255, 0.82);--glass-border:#00000014}
+[data-theme="dark"]{--gray-100:#212121;--gray-200:#262626;--gray-300:#2e2e2e;--gray-400:#383838;--gray-500:#454545;--gray-600:#5c5c5c;--gray-700:#7a7a7a;--gray-800:#a1a1a1;--gray-900:#c2c2c2;--gray-1000:#f5f5f5;--blue-100:#0e1a2e;--blue-200:#13233c;--blue-300:#182d4c;--blue-400:#1f3c66;--blue-500:#2c5490;--blue-600:#3f77cc;--blue-700:#4a8ae8;--blue-800:#6ba3f0;--blue-900:#9cc4f8;--blue-1000:#d3e4fd;--purple-100:#1e1430;--purple-200:#261a3c;--purple-300:#2f2049;--purple-400:#3d2a5e;--purple-500:#533b7d;--purple-600:#834df0;--purple-700:#7b45e5;--purple-800:#8f61ea;--purple-900:#c4a9fb;--purple-1000:#e4d7fe;--green-100:#0e2318;--green-200:#133020;--green-300:#193f2a;--green-400:#22553a;--green-500:#2f7350;--green-600:#3e9c6c;--green-700:#4fc183;--green-800:#66d097;--green-900:#8fe3b4;--green-1000:#c8f3da;--amber-100:#2a1c08;--amber-200:#38260c;--amber-300:#483111;--amber-400:#5f4218;--amber-500:#825a20;--amber-600:#b37c2a;--amber-700:#e0a03a;--amber-800:#f0b45c;--amber-900:#f5c67f;--amber-1000:#fbe4be;--red-100:#2c1214;--red-200:#3b181b;--red-300:#4c1f23;--red-400:#63292e;--red-500:#86383f;--red-600:#b54952;--red-700:#e05a66;--red-800:#ee7a83;--red-900:#f49ba1;--red-1000:#fbd2d5;--alpha-100:#ffffff0d;--alpha-200:#ffffff14;--alpha-300:#ffffff1a;--alpha-400:#ffffff24;--alpha-500:#ffffff36;--alpha-600:#ffffff4d;--alpha-700:#ffffff70;--alpha-800:#ffffff8f;--alpha-900:#ffffffb3;--alpha-1000:#ffffffe8;--bg-100:#1c1c1c;--bg-200:#171717;--surface-glass:rgba(28, 28, 28, 0.82);--glass-border:#ffffff1a}
 :root{
   --text-primary:var(--gray-1000); --text-secondary:var(--gray-900);
   --text-tertiary:var(--gray-800); --text-disabled:var(--gray-700);
@@ -73,7 +73,7 @@ p{color:var(--text-secondary);max-width:68ch}
   linear-gradient(45deg,var(--gray-200) 25%,transparent 25%,transparent 75%,var(--gray-200) 75%);
   background-size:10px 10px;background-position:0 0,5px 5px}
 .swatch b{font-size:11px;font-weight:600;line-height:14px}
-.swatch span{font-size:10px;line-height:14px;color:var(--text-tertiary);
+.swatch span{font-size:11px;line-height:14px;color:var(--text-tertiary);
   overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .swatch em{font-style:normal;font-size:11px;line-height:16px;color:var(--text-tertiary);margin-top:2px}
 @media(max-width:900px){.scalegrid{grid-template-columns:repeat(5,minmax(0,1fr))}}
@@ -170,15 +170,15 @@ td.num{font-family:var(--mono);font-size:12px}
   color:var(--text-tertiary);white-space:nowrap}
 .mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:var(--sp6) var(--sp4)}
 .mcell h4{margin:0 0 var(--sp2)}
-.mnote{font-size:11.5px;line-height:17px;color:var(--text-tertiary);margin-top:var(--sp2)}
+.mnote{font-size:12px;line-height:16px;color:var(--text-tertiary);margin-top:var(--sp2)}
 .av{border-radius:var(--r-full);background:var(--gray-200);color:var(--text-secondary);
   display:inline-flex;align-items:center;justify-content:center;font-weight:600}
 .tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:var(--r-sm);
   background:var(--alpha-100);color:var(--text-secondary);font-size:12px}
 .ptrack{height:4px;background:var(--gray-200);border-radius:var(--r-full);overflow:hidden}
 .ptrack i{display:block;height:100%;background:var(--brand-solid);border-radius:var(--r-full)}
-.alert{display:flex;gap:8px;align-items:flex-start;padding:10px 12px;border-radius:var(--r-md);
-  font-size:12.5px;line-height:18px;border:1px solid;margin-bottom:8px}
+.alert{display:flex;gap:8px;align-items:flex-start;padding:12px;border-radius:var(--r-md);
+  font-size:13px;line-height:20px;border:1px solid;margin-bottom:8px}
 .alert svg{flex:none;margin-top:1px}
 .al-info{color:var(--blue-900);background:var(--blue-100);border-color:var(--blue-400)}
 .al-warn{color:var(--amber-900);background:var(--amber-100);border-color:var(--amber-400)}
@@ -204,10 +204,26 @@ td.num{font-family:var(--mono);font-size:12px}
 .raditem b{font-size:13px;font-weight:600}
 .raditem .mono{font-size:11px;color:var(--text-tertiary)}
 .raditem em{font-style:normal;font-size:11px;line-height:16px;color:var(--text-tertiary)}
+/* 玻璃表面：底下铺一张模拟壁纸，玻璃面板浮在上面 */
+.glass-wallpaper-mockup{position:relative;border-radius:var(--r-lg);overflow:hidden;padding:28px;margin-bottom:var(--sp4);
+  background:linear-gradient(115deg,#0b1030 0%,#2b1a5e 34%,#7d5fb8 62%,#e6dcff 100%)}
+.glasspanel{-webkit-backdrop-filter:blur(40px) saturate(1.6);backdrop-filter:blur(40px) saturate(1.6);
+  background:var(--surface-glass);border:1px solid var(--glass-border);
+  border-radius:var(--r-lg);padding:var(--sp4);max-width:420px}
+.glasspanel b{font-size:14px;color:var(--text-primary)}
+.glasspanel p{font-size:13px;line-height:20px}
+.catrow{display:flex;flex-wrap:wrap;gap:var(--sp3)}
+.catitem{flex:1 1 150px;min-width:150px;display:flex;flex-direction:column;gap:2px;
+  padding:var(--sp3);border:1px solid var(--border-subtle);border-radius:var(--r-md)}
+.catav{width:32px;height:32px;border-radius:var(--r-full);display:inline-flex;align-items:center;
+  justify-content:center;font-size:13px;font-weight:600;margin-bottom:6px}
+.catitem b{font-size:13px;color:var(--text-primary)}
+.catitem .mono{font-family:var(--mono);font-size:11px;color:var(--text-tertiary)}
+.catitem em{font-style:normal;font-size:12px;color:var(--text-secondary)}
 .spacelist{display:flex;flex-direction:column}
 .spitem{display:flex;align-items:center;gap:var(--sp3);padding:7px 0;border-bottom:1px solid var(--alpha-100)}
 .spitem:last-child{border-bottom:none}
-.spbar{height:12px;background:var(--purple-400);border-radius:2px;flex:none}
+.spbar{height:12px;background:var(--purple-400);border-radius:var(--r-sm);flex:none}
 .spitem b{width:52px;flex:none;font-size:12px;color:var(--text-primary)}
 .sptok{font-family:var(--mono);font-size:11px;color:var(--text-tertiary);width:96px;flex:none}
 .spitem em{font-style:normal;font-size:12px;color:var(--text-secondary)}
@@ -247,7 +263,7 @@ td.num{font-family:var(--mono);font-size:12px}
 <header class="top">
   <span class="brandmark"></span>
   <b style="font-size:16px">码道 Desktop &amp; Web</b>
-  <span class="ver">design v1.3</span>
+  <span class="ver">design v1.4</span>
   <div style="margin-left:auto;display:flex;gap:8px;align-items:center">
     <span class="mono" style="font-size:12px;color:var(--text-tertiary)" id="closure"></span>
     <button class="btn btn-secondary" id="themebtn">切换主题</button>
@@ -264,6 +280,8 @@ td.num{font-family:var(--mono);font-size:12px}
   <a href="#code">代码域</a>
   <a href="#iconcolor">图标色</a>
   <a href="#viz">数据可视化</a>
+  <a href="#glass">玻璃表面</a>
+  <a href="#category">分类色</a>
   <a href="#more">补充组件</a>
   <a href="#typo">字体</a>
   <a href="#shape">形状</a>
@@ -583,6 +601,7 @@ Dark 色阶越高越浅，同一条规则会让白字掉到 <code>4.15</code>。
 <div class="typorow"><span class="tk">label-14</span><span style="font-family:var(--sans);font-size:14px;line-height:20px;font-weight:400;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">The quick brown fox 码道 Agent 工作台 0123</span><span class="tm">14px / 20px · 400</span></div>
 <div class="typorow"><span class="tk">label-13</span><span style="font-family:var(--sans);font-size:13px;line-height:18px;font-weight:400;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">The quick brown fox 码道 Agent 工作台 0123</span><span class="tm">13px / 18px · 400</span></div>
 <div class="typorow"><span class="tk">label-12</span><span style="font-family:var(--sans);font-size:12px;line-height:16px;font-weight:400;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">The quick brown fox 码道 Agent 工作台 0123</span><span class="tm">12px / 16px · 400</span></div>
+<div class="typorow"><span class="tk">label-11</span><span style="font-family:var(--sans);font-size:11px;line-height:14px;font-weight:500;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">The quick brown fox 码道 Agent 工作台 0123</span><span class="tm">11px / 14px · 500</span></div>
 <div class="typorow"><span class="tk">button-14</span><span style="font-family:var(--sans);font-size:14px;line-height:20px;font-weight:500;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">The quick brown fox 码道 Agent 工作台 0123</span><span class="tm">14px / 20px · 500</span></div>
 <div class="typorow"><span class="tk">button-13</span><span style="font-family:var(--sans);font-size:13px;line-height:18px;font-weight:500;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">The quick brown fox 码道 Agent 工作台 0123</span><span class="tm">13px / 18px · 500</span></div>
 <div class="typorow"><span class="tk">mono-14</span><span style="font-family:var(--mono);font-size:14px;line-height:22px;font-weight:400;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">const runId = 'run_03'; // 0123</span><span class="tm">14px / 22px · 400</span></div>
@@ -685,6 +704,31 @@ Dark 色阶越高越浅，同一条规则会让白字掉到 <code>4.15</code>。
 超过 5 个分类还要靠颜色区分，通常说明图表本身选错了。<br>
 图表里的红 / 琥珀 / 绿<b>不自动带状态含义</b>——它们只是第 3/4/5 序列；若图表要表达状态，必须与状态色语义一致并在图例写明。
 图表必须提供除颜色外的第二编码（图例文字、直接标注或图案）。</div>
+</div></section>
+<section id="glass"><h2>玻璃表面</h2><p class="lead">客户端外壳浮在桌面壁纸上时使用。这是系统里<b>唯一允许背景内容透出的表面</b>，也因此是唯一无法静态核算对比度的地方——必须用规则把不确定性关起来。</p><div class="card">
+<div class="glass-wallpaper-mockup"><div class="glasspanel"><b>玻璃面板</b><p style="color:var(--text-secondary);margin:6px 0 0">text-secondary 在最差壁纸下仍达标</p><p style="color:var(--text-tertiary);margin:4px 0 0">text-tertiary 不达标 —— 规范禁止用在玻璃上</p></div></div>
+<h4>不透明度是算出来的，不是调出来的</h4><p class="mnote">把背景取到<b>最差情况</b>（Light 纯黑壁纸 / Dark 纯白壁纸），反推 <code>text-secondary</code> 仍达 4.5 所需的下限。下表由脚本实算。</p>
+<table><thead><tr><th>主题</th><th>不透明度</th><th>最差合成底</th><th>text-primary</th><th>text-secondary</th><th>text-tertiary</th></tr></thead><tbody>
+<tr><td>Light</td><td class="mono">0.70<br><span style="font-size:11px;color:var(--text-tertiary)">低于下限</span></td><td class="mono">#b2b2b2</td><td class="mono">8.46 ✅</td><td class="mono" style="color:var(--red-900)">3.99 ⚠️</td><td class="mono" style="color:var(--red-900)">2.40 ⚠️</td></tr>
+<tr><td>Light</td><td class="mono">0.76<br><span style="font-size:11px;color:var(--text-tertiary)">下限</span></td><td class="mono">#c2c2c2</td><td class="mono">10.06 ✅</td><td class="mono">4.75 ✅</td><td class="mono" style="color:var(--red-900)">2.86 ⚠️</td></tr>
+<tr style="background:var(--purple-100)"><td>Light</td><td class="mono">0.82<br><span style="font-size:11px;color:var(--text-tertiary)">规范取值</span></td><td class="mono">#d1d1d1</td><td class="mono">11.74 ✅</td><td class="mono">5.54 ✅</td><td class="mono" style="color:var(--red-900)">3.34 ⚠️</td></tr>
+<tr><td>Dark</td><td class="mono">0.70<br><span style="font-size:11px;color:var(--text-tertiary)">低于下限</span></td><td class="mono">#606060</td><td class="mono">5.77 ✅</td><td class="mono" style="color:var(--red-900)">3.53 ⚠️</td><td class="mono" style="color:var(--red-900)">2.43 ⚠️</td></tr>
+<tr><td>Dark</td><td class="mono">0.78<br><span style="font-size:11px;color:var(--text-tertiary)">下限</span></td><td class="mono">#4e4e4e</td><td class="mono">7.63 ✅</td><td class="mono">4.67 ✅</td><td class="mono" style="color:var(--red-900)">3.22 ⚠️</td></tr>
+<tr style="background:var(--purple-100)"><td>Dark</td><td class="mono">0.82<br><span style="font-size:11px;color:var(--text-tertiary)">规范取值</span></td><td class="mono">#454545</td><td class="mono">8.79 ✅</td><td class="mono">5.38 ✅</td><td class="mono" style="color:var(--red-900)">3.71 ⚠️</td></tr>
+</tbody></table>
+<div class="note"><b>下限：Light 0.76 / Dark 0.78</b>，规范取 <code>0.82</code> 以留余量。低于下限即使在自家壁纸上看着没问题，换一张壁纸就会不达标——<b>玻璃表面的对比度必须按最差背景判定，不能按当前壁纸判定。</b><br><code>text-tertiary</code> 在任何可用不透明度下都不达标（要达 4.5 需 0.94，那已经不是玻璃了）。玻璃上原本用 tertiary 的元数据一律提升到 <code>text-secondary</code>。</div>
+<h4>交互态继续用 <code>alpha-*</code>，不要另造一套</h4><div class="dd"><div class="do"><h5>Do · 朝不透明方向叠加</h5><p>Light 玻璃上叠黑色 <code>alpha-*</code>，Dark 玻璃上叠白色 <code>alpha-*</code>，与非玻璃表面完全一致。不透明度下限保证了玻璃基底始终不低于 <code>#d1d1d1</code>（Light），既有 alpha 阶在两端都能产生稳定差量。</p></div><div class="dont"><h5>Don&rsquo;t · 白叠白</h5><p>玻璃基底在亮壁纸区已接近 <code>#ffffff</code>，再叠 24% 白几乎没有变化；同一条规则在暗壁纸区却很明显——<b>Hover 强度随壁纸漂移</b>。需要为玻璃手写一串 <code>rgba(255,255,255,.16/.2/.24/.28/.34/.42/.62)</code>，就说明叠加方向搞反了。</p></div></div>
+<div class="note">选中态必须用<b>不透明</b>填充（<code>purple-100</code>）——选中是持久状态，不允许强度随壁纸变化。玻璃区内需要独立边界的控件用不透明 <code>surface-primary</code>：<b>玻璃不叠玻璃。</b></div>
+</div></section>
+<section id="category"><h2>分类色</h2><p class="lead">既不是状态、也不是数据序列的第三类着色需求：给角色、领域或对象类型一个稳定的身份色。<b>用复用解决，不用扩阶解决</b>——它出现在头像、封面、徽标这类独立标识面上，不与任务流同处一行，因此可以安全复用已有色阶（「同色不同形」判据的用法）。</p><div class="card">
+<div class="catrow">
+<div class="catitem"><span class="catav" style="background:var(--blue-100);color:var(--blue-900)">设</span><b>category-1</b><span class="mono">blue-100 / blue-900</span><em>设计 / UX</em></div>
+<div class="catitem"><span class="catav" style="background:var(--purple-100);color:var(--purple-900)">研</span><b>category-2</b><span class="mono">purple-100 / purple-900</span><em>研发 / 架构</em></div>
+<div class="catitem"><span class="catav" style="background:var(--green-100);color:var(--green-900)">测</span><b>category-3</b><span class="mono">green-100 / green-900</span><em>测试 / 质量</em></div>
+<div class="catitem"><span class="catav" style="background:var(--amber-100);color:var(--amber-900)">运</span><b>category-4</b><span class="mono">amber-100 / amber-900</span><em>运营 / 数据</em></div>
+<div class="catitem"><span class="catav" style="background:var(--gray-200);color:var(--gray-900)">第</span><b>category-neutral</b><span class="mono">gray-200 / gray-900</span><em>第五类起</em></div>
+</div>
+<div class="note"><b>只有四类，红不参与分类。</b>与文件类型同理：红是失败色，一个角色不应该长得像一次失败。<b>超过四类不加色相</b>，第五类起用 <code>category-neutral</code> + 首字母或图形——需要区分的类别超过四种时，通常说明该用图形符号而不是颜色。<br>作用范围限身份标识面（头像底、封面、角色徽标、空间图标）；<b>不得进入 Status Chip、状态点、任务卡边框</b>或任何与任务状态同处一行的位置——那里紫色只能读作「运行中」。分类色只用 <code>100</code> 底 + <code>900</code> 字这一种形态，不做实色填充；实色是状态与品牌的形态。<br>分类到色号的映射必须在产品内<b>全局稳定</b>：同一个角色在任何页面都是同一个 <code>category-n</code>，不按列表位置轮转。</div>
 </div></section>
 <section id="more"><h2>补充组件</h2>
 <p class="lead">以下组件在 Agent 工作台高频出现，尺寸与状态规则与主组件一致。</p>

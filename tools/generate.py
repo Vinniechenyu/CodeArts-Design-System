@@ -39,6 +39,9 @@ def theme_vars(th):
             if k in RES: out.append(f"--{s}-{st}:{RES[k]}")
     for n in (100, 200):
         out.append(f"--bg-{n}:{RES[f'{th}-background-{n}']}")
+    # 玻璃表面：半透明，不属于任何色阶，直接取语义别名的字面值
+    out.append(f"--surface-glass:{RES[f'{th}-surface-glass']}")
+    out.append(f"--glass-border:{RES[f'{th}-glass-border']}")
     return ";".join(out)
 
 # ── 页面数据（供 JS 实时核检）────────────────────────────────────
@@ -177,7 +180,7 @@ p{{color:var(--text-secondary);max-width:68ch}}
   linear-gradient(45deg,var(--gray-200) 25%,transparent 25%,transparent 75%,var(--gray-200) 75%);
   background-size:10px 10px;background-position:0 0,5px 5px}}
 .swatch b{{font-size:11px;font-weight:600;line-height:14px}}
-.swatch span{{font-size:10px;line-height:14px;color:var(--text-tertiary);
+.swatch span{{font-size:11px;line-height:14px;color:var(--text-tertiary);
   overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
 .swatch em{{font-style:normal;font-size:11px;line-height:16px;color:var(--text-tertiary);margin-top:2px}}
 @media(max-width:900px){{.scalegrid{{grid-template-columns:repeat(5,minmax(0,1fr))}}}}
@@ -274,15 +277,15 @@ td.num{{font-family:var(--mono);font-size:12px}}
   color:var(--text-tertiary);white-space:nowrap}}
 .mgrid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:var(--sp6) var(--sp4)}}
 .mcell h4{{margin:0 0 var(--sp2)}}
-.mnote{{font-size:11.5px;line-height:17px;color:var(--text-tertiary);margin-top:var(--sp2)}}
+.mnote{{font-size:12px;line-height:16px;color:var(--text-tertiary);margin-top:var(--sp2)}}
 .av{{border-radius:var(--r-full);background:var(--gray-200);color:var(--text-secondary);
   display:inline-flex;align-items:center;justify-content:center;font-weight:600}}
 .tag{{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:var(--r-sm);
   background:var(--alpha-100);color:var(--text-secondary);font-size:12px}}
 .ptrack{{height:4px;background:var(--gray-200);border-radius:var(--r-full);overflow:hidden}}
 .ptrack i{{display:block;height:100%;background:var(--brand-solid);border-radius:var(--r-full)}}
-.alert{{display:flex;gap:8px;align-items:flex-start;padding:10px 12px;border-radius:var(--r-md);
-  font-size:12.5px;line-height:18px;border:1px solid;margin-bottom:8px}}
+.alert{{display:flex;gap:8px;align-items:flex-start;padding:12px;border-radius:var(--r-md);
+  font-size:13px;line-height:20px;border:1px solid;margin-bottom:8px}}
 .alert svg{{flex:none;margin-top:1px}}
 .al-info{{color:var(--blue-900);background:var(--blue-100);border-color:var(--blue-400)}}
 .al-warn{{color:var(--amber-900);background:var(--amber-100);border-color:var(--amber-400)}}
@@ -308,10 +311,26 @@ td.num{{font-family:var(--mono);font-size:12px}}
 .raditem b{{font-size:13px;font-weight:600}}
 .raditem .mono{{font-size:11px;color:var(--text-tertiary)}}
 .raditem em{{font-style:normal;font-size:11px;line-height:16px;color:var(--text-tertiary)}}
+/* 玻璃表面：底下铺一张模拟壁纸，玻璃面板浮在上面 */
+.glass-wallpaper-mockup{{position:relative;border-radius:var(--r-lg);overflow:hidden;padding:28px;margin-bottom:var(--sp4);
+  background:linear-gradient(115deg,#0b1030 0%,#2b1a5e 34%,#7d5fb8 62%,#e6dcff 100%)}}
+.glasspanel{{-webkit-backdrop-filter:blur(40px) saturate(1.6);backdrop-filter:blur(40px) saturate(1.6);
+  background:var(--surface-glass);border:1px solid var(--glass-border);
+  border-radius:var(--r-lg);padding:var(--sp4);max-width:420px}}
+.glasspanel b{{font-size:14px;color:var(--text-primary)}}
+.glasspanel p{{font-size:13px;line-height:20px}}
+.catrow{{display:flex;flex-wrap:wrap;gap:var(--sp3)}}
+.catitem{{flex:1 1 150px;min-width:150px;display:flex;flex-direction:column;gap:2px;
+  padding:var(--sp3);border:1px solid var(--border-subtle);border-radius:var(--r-md)}}
+.catav{{width:32px;height:32px;border-radius:var(--r-full);display:inline-flex;align-items:center;
+  justify-content:center;font-size:13px;font-weight:600;margin-bottom:6px}}
+.catitem b{{font-size:13px;color:var(--text-primary)}}
+.catitem .mono{{font-family:var(--mono);font-size:11px;color:var(--text-tertiary)}}
+.catitem em{{font-style:normal;font-size:12px;color:var(--text-secondary)}}
 .spacelist{{display:flex;flex-direction:column}}
 .spitem{{display:flex;align-items:center;gap:var(--sp3);padding:7px 0;border-bottom:1px solid var(--alpha-100)}}
 .spitem:last-child{{border-bottom:none}}
-.spbar{{height:12px;background:var(--purple-400);border-radius:2px;flex:none}}
+.spbar{{height:12px;background:var(--purple-400);border-radius:var(--r-sm);flex:none}}
 .spitem b{{width:52px;flex:none;font-size:12px;color:var(--text-primary)}}
 .sptok{{font-family:var(--mono);font-size:11px;color:var(--text-tertiary);width:96px;flex:none}}
 .spitem em{{font-style:normal;font-size:12px;color:var(--text-secondary)}}
@@ -368,6 +387,8 @@ td.num{{font-family:var(--mono);font-size:12px}}
   <a href="#code">代码域</a>
   <a href="#iconcolor">图标色</a>
   <a href="#viz">数据可视化</a>
+  <a href="#glass">玻璃表面</a>
+  <a href="#category">分类色</a>
   <a href="#more">补充组件</a>
   <a href="#typo">字体</a>
   <a href="#shape">形状</a>
@@ -688,6 +709,94 @@ A('''<h4>示意：阶段耗时分布</h4>
 图表里的红 / 琥珀 / 绿<b>不自动带状态含义</b>——它们只是第 3/4/5 序列；若图表要表达状态，必须与状态色语义一致并在图例写明。
 图表必须提供除颜色外的第二编码（图例文字、直接标注或图案）。</div>
 </div></section>''')
+
+# ── 玻璃表面 ─────────────────────────────────────────────────
+def _mix(over, alpha, under):
+    o, u = over.lstrip("#"), under.lstrip("#")
+    return "#" + "".join("%02x" % round(alpha * int(o[i:i+2], 16) + (1 - alpha) * int(u[i:i+2], 16))
+                         for i in (0, 2, 4))
+
+def _lin(c):
+    c /= 255.0
+    return c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4
+
+def _lum(h):
+    h = h.lstrip("#")
+    return 0.2126*_lin(int(h[0:2],16)) + 0.7152*_lin(int(h[2:4],16)) + 0.0722*_lin(int(h[4:6],16))
+
+def _cr(a, b):
+    x, y = _lum(a), _lum(b)
+    return (max(x, y) + 0.05) / (min(x, y) + 0.05)
+
+A('<section id="glass"><h2>玻璃表面</h2>'
+  '<p class="lead">客户端外壳浮在桌面壁纸上时使用。这是系统里<b>唯一允许背景内容透出的表面</b>，'
+  '也因此是唯一无法静态核算对比度的地方——必须用规则把不确定性关起来。</p><div class="card">')
+A('<div class="glass-wallpaper-mockup">'
+  '<div class="glasspanel"><b>玻璃面板</b>'
+  '<p style="color:var(--text-secondary);margin:6px 0 0">text-secondary 在最差壁纸下仍达标</p>'
+  '<p style="color:var(--text-tertiary);margin:4px 0 0">text-tertiary 不达标 —— 规范禁止用在玻璃上</p>'
+  '</div></div>')
+A('<h4>不透明度是算出来的，不是调出来的</h4>'
+  '<p class="mnote">把背景取到<b>最差情况</b>（Light 纯黑壁纸 / Dark 纯白壁纸），反推 '
+  '<code>text-secondary</code> 仍达 4.5 所需的下限。下表由脚本实算。</p>')
+A('<table><thead><tr><th>主题</th><th>不透明度</th><th>最差合成底</th>'
+  '<th>text-primary</th><th>text-secondary</th><th>text-tertiary</th></tr></thead><tbody>')
+for th, tint, worst, floor in (("Light", "#ffffff", "#000000", 0.76),
+                               ("Dark",  "#1c1c1c", "#ffffff", 0.78)):
+    lo = th.lower()
+    for op, tag in ((0.70, "低于下限"), (floor, "下限"), (0.82, "规范取值")):
+        base = _mix(tint, op, worst)
+        vals = []
+        for tok in ("gray-1000", "gray-900", "gray-800"):
+            a = _cr(res(fm["colors"]["%s-%s" % (lo, tok)]), base)
+            ok = a >= 4.5
+            vals.append('<td class="mono"%s>%.2f %s</td>'
+                        % ('' if ok else ' style="color:var(--red-900)"', a, "✅" if ok else "⚠️"))
+        A('<tr%s><td>%s</td><td class="mono">%.2f<br><span style="font-size:11px;color:var(--text-tertiary)">%s</span></td>'
+          '<td class="mono">%s</td>%s</tr>'
+          % (' style="background:var(--purple-100)"' if tag == "规范取值" else "",
+             th, op, tag, base, "".join(vals)))
+A('</tbody></table>')
+A('<div class="note"><b>下限：Light 0.76 / Dark 0.78</b>，规范取 <code>0.82</code> 以留余量。'
+  '低于下限即使在自家壁纸上看着没问题，换一张壁纸就会不达标——'
+  '<b>玻璃表面的对比度必须按最差背景判定，不能按当前壁纸判定。</b><br>'
+  '<code>text-tertiary</code> 在任何可用不透明度下都不达标（要达 4.5 需 0.94，那已经不是玻璃了）。'
+  '玻璃上原本用 tertiary 的元数据一律提升到 <code>text-secondary</code>。</div>')
+A('<h4>交互态继续用 <code>alpha-*</code>，不要另造一套</h4>'
+  '<div class="dd"><div class="do"><h5>Do · 朝不透明方向叠加</h5>'
+  '<p>Light 玻璃上叠黑色 <code>alpha-*</code>，Dark 玻璃上叠白色 <code>alpha-*</code>，与非玻璃表面完全一致。'
+  '不透明度下限保证了玻璃基底始终不低于 <code>#d1d1d1</code>（Light），既有 alpha 阶在两端都能产生稳定差量。</p></div>'
+  '<div class="dont"><h5>Don&rsquo;t · 白叠白</h5>'
+  '<p>玻璃基底在亮壁纸区已接近 <code>#ffffff</code>，再叠 24% 白几乎没有变化；'
+  '同一条规则在暗壁纸区却很明显——<b>Hover 强度随壁纸漂移</b>。'
+  '需要为玻璃手写一串 <code>rgba(255,255,255,.16/.2/.24/.28/.34/.42/.62)</code>，就说明叠加方向搞反了。</p></div></div>')
+A('<div class="note">选中态必须用<b>不透明</b>填充（<code>purple-100</code>）——选中是持久状态，不允许强度随壁纸变化。'
+  '玻璃区内需要独立边界的控件用不透明 <code>surface-primary</code>：<b>玻璃不叠玻璃。</b></div>')
+A('</div></section>')
+
+# ── 分类色 ───────────────────────────────────────────────────
+A('<section id="category"><h2>分类色</h2>'
+  '<p class="lead">既不是状态、也不是数据序列的第三类着色需求：给角色、领域或对象类型一个稳定的身份色。'
+  '<b>用复用解决，不用扩阶解决</b>——它出现在头像、封面、徽标这类独立标识面上，不与任务流同处一行，'
+  '因此可以安全复用已有色阶（「同色不同形」判据的用法）。</p><div class="card">')
+A('<div class="catrow">')
+CATS = [("category-1", "blue", "设计 / UX"), ("category-2", "purple", "研发 / 架构"),
+        ("category-3", "green", "测试 / 质量"), ("category-4", "amber", "运营 / 数据"),
+        ("category-neutral", "gray", "第五类起")]
+for tok, hue, use in CATS:
+    bg = "%s-200" % hue if hue == "gray" else "%s-100" % hue
+    A('<div class="catitem"><span class="catav" style="background:var(--%s);color:var(--%s-900)">%s</span>'
+      '<b>%s</b><span class="mono">%s / %s-900</span><em>%s</em></div>'
+      % (bg, hue, use[:1], tok, bg, hue, use))
+A('</div>')
+A('<div class="note"><b>只有四类，红不参与分类。</b>与文件类型同理：红是失败色，一个角色不应该长得像一次失败。'
+  '<b>超过四类不加色相</b>，第五类起用 <code>category-neutral</code> + 首字母或图形——'
+  '需要区分的类别超过四种时，通常说明该用图形符号而不是颜色。<br>'
+  '作用范围限身份标识面（头像底、封面、角色徽标、空间图标）；'
+  '<b>不得进入 Status Chip、状态点、任务卡边框</b>或任何与任务状态同处一行的位置——那里紫色只能读作「运行中」。'
+  '分类色只用 <code>100</code> 底 + <code>900</code> 字这一种形态，不做实色填充；实色是状态与品牌的形态。<br>'
+  '分类到色号的映射必须在产品内<b>全局稳定</b>：同一个角色在任何页面都是同一个 <code>category-n</code>，不按列表位置轮转。</div>')
+A('</div></section>')
 
 A('''<section id="more"><h2>补充组件</h2>
 <p class="lead">以下组件在 Agent 工作台高频出现，尺寸与状态规则与主组件一致。</p>

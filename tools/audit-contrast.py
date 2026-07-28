@@ -85,6 +85,48 @@ for th in ("light", "dark"):
     row("状态 400 边框 purple-400", th+"-purple-400", th+"-background-100", 3.0,
         "← 已知且有意：仅承担分组修饰，不负责识别控件")
 
+print("\n【玻璃表面】—— 按**最差背景**判定：Light 取纯黑壁纸、Dark 取纯白壁纸")
+def mix(over, alpha, under):
+    """over 以 alpha 不透明度叠在 under 上，返回合成色。"""
+    o, u = over.lstrip("#"), under.lstrip("#")
+    return "#" + "".join("%02x" % round(alpha*int(o[i:i+2],16) + (1-alpha)*int(u[i:i+2],16))
+                         for i in (0, 2, 4))
+
+GLASS = {"light": ("#ffffff", "#000000"), "dark": ("#1c1c1c", "#ffffff")}
+for th in ("light", "dark"):
+    tint, worst = GLASS[th]
+    m = re.search(r"([\d.]+)\s*\)\s*$", res(C["%s-surface-glass" % th]))
+    alpha = float(m.group(1))
+    base = mix(tint, alpha, worst)
+    print("  %s  surface-glass 不透明度 %.2f  →  最差合成底 %s" % (th, alpha, base))
+    for lbl, tok, target, note in (
+        ("text-primary   on surface-glass", "gray-1000", 4.5, ""),
+        ("text-secondary on surface-glass", "gray-900",  4.5, ""),
+        ("text-tertiary  on surface-glass", "gray-800",  4.5,
+         "← 已知且有意：规范禁止 tertiary 出现在玻璃上"),
+    ):
+        a = cr(V("%s-%s" % (th, tok)), base)
+        ok = a >= target
+        if not ok and not note:
+            fails.append((lbl + " (" + th + ")", a, target))
+        print("    %-44s %6.2f  %s  (>=%.1f) %s"
+              % (lbl, a, "OK  " if ok else "FAIL", target, note))
+    # 不透明度下限校验：低一档是否仍达标
+    floor = {"light": 0.76, "dark": 0.78}[th]
+    if alpha < floor:
+        fails.append(("%s surface-glass 不透明度低于下限 %.2f" % (th, floor), alpha, floor))
+    lo = cr(V("%s-gray-900" % th), mix(tint, floor, worst))
+    print("    %-44s %6.2f  %s  (>=4.5)  ← 下限 %.2f 处的 text-secondary"
+          % ("下限校验", lo, "OK  " if lo >= 4.5 else "FAIL", floor))
+
+print("\n【分类色】—— category-n 的 900 文字置于对应 100 底（目标 4.5）")
+for th in ("light", "dark"):
+    for i in range(1, 5):
+        row("category-%d  %s" % (i, th), "%s-category-%d-fg" % (th, i),
+            "%s-category-%d-bg" % (th, i), 4.5)
+    row("category-neutral  %s" % th, "%s-category-neutral-fg" % th,
+        "%s-category-neutral-bg" % th, 4.5)
+
 print("\n【实色填充上的前景色】—— 填充明度决定前景，不由主题决定")
 for th in ("light", "dark"):
     for s in ("purple", "green", "amber", "red", "blue"):
