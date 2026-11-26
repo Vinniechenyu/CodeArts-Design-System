@@ -1,0 +1,10 @@
+<svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20.000000" height="20.000000" fill="none" customframe="#000000">
+	<rect id="组合 91336294" width="20.000000" height="20.000000" x="0.000000" y="0.000000"></rect>
+	<g id="组合 91336293">
+		<path id="矢量 15703" d="M17.5 10C17.5 14.1418 14.1418 17.5 10 17.5L3.99752 17.5C3.78704 17.5 3.65589 17.2717 3.76193 17.0899L4.76485 15.3703C3.36759 14.0087 2.5 12.1057 2.5 10C2.5 5.85815 5.85815 2.5 10 2.5C14.1418 2.5 17.5 5.85815 17.5 10Z" fill-rule="evenodd" stroke="currentColor" stroke-width="1.250000"></path>
+		<g id="组合 91336292">
+			<path id="矢量 9731" d="M7 10L13 10" stroke="currentColor" stroke-linecap="round" stroke-width="1.250000"></path>
+			<path id="矢量 9732" d="M0 0L6 0" stroke="currentColor" stroke-linecap="round" stroke-width="1.250000" transform="matrix(0,1,-1,0,10,7)"></path>
+		</g>
+	</g>
+</svg>

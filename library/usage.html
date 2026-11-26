@@ -1,0 +1,6 @@
+<!doctype html><html lang="zh-CN" data-theme="light"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CodeArts 组件接入示例</title><link rel="stylesheet" href="../client/tokens.css"><link rel="stylesheet" href="site.css"><main><a href="../index.html">← 返回设计系统</a><h1>在原型中使用组件</h1><p>从交付目录的根路径加载以下文件，然后按组件文档中的中文名称引用。下方两个控件使用同一套公开接口渲染。</p><pre>&lt;link rel="stylesheet" href="client/tokens.css"&gt;
+&lt;script src="library/data.js"&gt;&lt;/script&gt;
+&lt;script src="library/components.js"&gt;&lt;/script&gt;
+
+&lt;codearts-component product="client" name="操作按钮"&gt;&lt;/codearts-component&gt;
+&lt;codearts-component product="ide" name="快捷键标签"&gt;&lt;/codearts-component&gt;</pre><div class="grid"><div class="sheet"><h3>桌面客户端</h3><codearts-component product="client" name="操作按钮"></codearts-component></div><div class="sheet"><h3>码道 IDE</h3><codearts-component product="ide" name="快捷键标签"></codearts-component></div></div><h2>主题与状态</h2><p>在页面根元素设置 data-theme="dark"，并在组件元素设置 theme="dark"。组件库提供本地展示、输入与选择状态，发送、授权、创建等业务动作由原型接入方实现。IDE 样张将部分运行时 DevUI 变量映射到当前工作台主题色，细节以组件文档的原始声明为准。</p></main><script src="data.js"></script><script src="components.js"></script></html>

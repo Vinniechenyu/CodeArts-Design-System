@@ -1,0 +1,2320 @@
+[
+  {
+    "screen": "client-task",
+    "element": "任务输入框",
+    "properties": {
+      "字号": {
+        "window": "14px",
+        "sample": "14px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "16px",
+        "sample": "16px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgb(255, 255, 255)",
+        "sample": "rgb(255, 255, 255)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "2px solid rgba(0, 0, 0, 0)",
+        "sample": "2px solid rgba(0, 0, 0, 0)"
+      }
+    }
+  },
+  {
+    "screen": "client-task",
+    "element": "模型按钮",
+    "properties": {
+      "字号": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "6px",
+        "sample": "6px"
+      },
+      "内边距": {
+        "window": "4px 6px 4px 2px",
+        "sample": "4px 6px 4px 2px"
+      },
+      "文字色": {
+        "window": "rgb(128, 128, 128)",
+        "sample": "rgb(128, 128, 128)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "顶边框": {
+        "window": "1px solid rgba(0, 0, 0, 0)",
+        "sample": "1px solid rgba(0, 0, 0, 0)"
+      }
+    }
+  },
+  {
+    "screen": "client-task",
+    "element": "模板分类",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "999px",
+        "sample": "999px"
+      },
+      "内边距": {
+        "window": "0px 8px",
+        "sample": "0px 8px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0.05)",
+        "sample": "rgba(0, 0, 0, 0.05)"
+      },
+      "行高": {
+        "window": "19.5px",
+        "sample": "19.5px"
+      },
+      "顶边框": {
+        "window": "1px solid rgba(0, 0, 0, 0.14)",
+        "sample": "1px solid rgba(0, 0, 0, 0.14)"
+      }
+    }
+  },
+  {
+    "screen": "client-task",
+    "element": "模板封面",
+    "properties": {
+      "字号": {
+        "window": "14px",
+        "sample": "14px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "10px",
+        "sample": "10px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(25, 25, 25)",
+        "sample": "0px none rgb(25, 25, 25)"
+      }
+    }
+  },
+  {
+    "screen": "client-task-dark",
+    "element": "任务输入框",
+    "properties": {
+      "字号": {
+        "window": "14px",
+        "sample": "14px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "16px",
+        "sample": "16px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(230, 230, 230)",
+        "sample": "rgb(230, 230, 230)"
+      },
+      "背景色": {
+        "window": "rgb(38, 38, 38)",
+        "sample": "rgb(38, 38, 38)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "2px solid rgba(0, 0, 0, 0)",
+        "sample": "2px solid rgba(0, 0, 0, 0)"
+      }
+    }
+  },
+  {
+    "screen": "client-task-dark",
+    "element": "模型按钮",
+    "properties": {
+      "字号": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "6px",
+        "sample": "6px"
+      },
+      "内边距": {
+        "window": "4px 6px 4px 2px",
+        "sample": "4px 6px 4px 2px"
+      },
+      "文字色": {
+        "window": "rgb(128, 128, 128)",
+        "sample": "rgb(128, 128, 128)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "顶边框": {
+        "window": "1px solid rgba(0, 0, 0, 0)",
+        "sample": "1px solid rgba(0, 0, 0, 0)"
+      }
+    }
+  },
+  {
+    "screen": "client-task-dark",
+    "element": "模板封面",
+    "properties": {
+      "字号": {
+        "window": "14px",
+        "sample": "14px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "10px",
+        "sample": "10px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(230, 230, 230)",
+        "sample": "rgb(230, 230, 230)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(230, 230, 230)",
+        "sample": "0px none rgb(230, 230, 230)"
+      }
+    }
+  },
+  {
+    "screen": "client-model",
+    "element": "模型触发器",
+    "properties": {
+      "字号": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "6px",
+        "sample": "6px"
+      },
+      "内边距": {
+        "window": "4px 6px 4px 2px",
+        "sample": "4px 6px 4px 2px"
+      },
+      "文字色": {
+        "window": "rgb(128, 128, 128)",
+        "sample": "rgb(128, 128, 128)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0.05)",
+        "sample": "rgba(0, 0, 0, 0.05)"
+      },
+      "行高": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "顶边框": {
+        "window": "1px solid rgba(0, 0, 0, 0)",
+        "sample": "1px solid rgba(0, 0, 0, 0)"
+      }
+    }
+  },
+  {
+    "screen": "client-model",
+    "element": "列表项",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "6px",
+        "sample": "6px"
+      },
+      "内边距": {
+        "window": "5px 10px",
+        "sample": "5px 10px"
+      },
+      "文字色": {
+        "window": "rgb(116, 36, 244)",
+        "sample": "rgb(116, 36, 244)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(116, 36, 244)",
+        "sample": "0px none rgb(116, 36, 244)"
+      }
+    }
+  },
+  {
+    "screen": "client-model",
+    "element": "倍率",
+    "properties": {
+      "字号": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(128, 128, 128)",
+        "sample": "rgb(128, 128, 128)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(128, 128, 128)",
+        "sample": "0px none rgb(128, 128, 128)"
+      }
+    }
+  },
+  {
+    "screen": "client-workspace",
+    "element": "搜索栏",
+    "properties": {
+      "字号": {
+        "window": "14px",
+        "sample": "14px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "6px",
+        "sample": "6px"
+      },
+      "内边距": {
+        "window": "4px 10px",
+        "sample": "4px 10px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgb(250, 250, 250)",
+        "sample": "rgb(250, 250, 250)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(25, 25, 25)",
+        "sample": "0px none rgb(25, 25, 25)"
+      }
+    }
+  },
+  {
+    "screen": "client-workspace",
+    "element": "空结果",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "8px 10px",
+        "sample": "8px 10px"
+      },
+      "文字色": {
+        "window": "rgb(128, 128, 128)",
+        "sample": "rgb(128, 128, 128)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(128, 128, 128)",
+        "sample": "0px none rgb(128, 128, 128)"
+      }
+    }
+  },
+  {
+    "screen": "client-workspace",
+    "element": "菜单操作",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "6px",
+        "sample": "6px"
+      },
+      "内边距": {
+        "window": "8px 10px",
+        "sample": "8px 10px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(25, 25, 25)",
+        "sample": "0px none rgb(25, 25, 25)"
+      }
+    }
+  },
+  {
+    "screen": "client-dialog",
+    "element": "创建弹窗",
+    "properties": {
+      "字号": {
+        "window": "14px",
+        "sample": "14px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "16px",
+        "sample": "16px"
+      },
+      "内边距": {
+        "window": "24px 24px 20px",
+        "sample": "24px 24px 20px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgb(255, 255, 255)",
+        "sample": "rgb(255, 255, 255)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(25, 25, 25)",
+        "sample": "0px none rgb(25, 25, 25)"
+      }
+    }
+  },
+  {
+    "screen": "client-dialog",
+    "element": "名称字段",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "8px",
+        "sample": "8px"
+      },
+      "内边距": {
+        "window": "0px 12px",
+        "sample": "0px 12px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgb(250, 250, 250)",
+        "sample": "rgb(250, 250, 250)"
+      },
+      "行高": {
+        "window": "normal",
+        "sample": "normal"
+      },
+      "顶边框": {
+        "window": "1px solid rgb(105, 32, 220)",
+        "sample": "1px solid rgb(105, 32, 220)"
+      }
+    }
+  },
+  {
+    "screen": "client-dialog",
+    "element": "确认按钮",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "8px",
+        "sample": "8px"
+      },
+      "内边距": {
+        "window": "0px 16px",
+        "sample": "0px 16px"
+      },
+      "文字色": {
+        "window": "rgb(255, 255, 255)",
+        "sample": "rgb(255, 255, 255)"
+      },
+      "背景色": {
+        "window": "rgb(105, 32, 220)",
+        "sample": "rgb(105, 32, 220)"
+      },
+      "行高": {
+        "window": "normal",
+        "sample": "normal"
+      },
+      "顶边框": {
+        "window": "0px none rgb(255, 255, 255)",
+        "sample": "0px none rgb(255, 255, 255)"
+      }
+    }
+  },
+  {
+    "screen": "client-dialog-focus",
+    "element": "焦点字段",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "8px",
+        "sample": "8px"
+      },
+      "内边距": {
+        "window": "0px 12px",
+        "sample": "0px 12px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgb(250, 250, 250)",
+        "sample": "rgb(250, 250, 250)"
+      },
+      "行高": {
+        "window": "normal",
+        "sample": "normal"
+      },
+      "顶边框": {
+        "window": "1px solid rgb(105, 32, 220)",
+        "sample": "1px solid rgb(105, 32, 220)"
+      }
+    }
+  },
+  {
+    "screen": "client-dialog-focus",
+    "element": "确认按钮",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "8px",
+        "sample": "8px"
+      },
+      "内边距": {
+        "window": "0px 16px",
+        "sample": "0px 16px"
+      },
+      "文字色": {
+        "window": "rgb(255, 255, 255)",
+        "sample": "rgb(255, 255, 255)"
+      },
+      "背景色": {
+        "window": "rgb(105, 32, 220)",
+        "sample": "rgb(105, 32, 220)"
+      },
+      "行高": {
+        "window": "normal",
+        "sample": "normal"
+      },
+      "顶边框": {
+        "window": "0px none rgb(255, 255, 255)",
+        "sample": "0px none rgb(255, 255, 255)"
+      }
+    }
+  },
+  {
+    "screen": "client-schedule",
+    "element": "推荐模板",
+    "properties": {
+      "字号": {
+        "window": "14px",
+        "sample": "14px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "16px",
+        "sample": "16px"
+      },
+      "内边距": {
+        "window": "24px",
+        "sample": "24px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgb(255, 255, 255)",
+        "sample": "rgb(255, 255, 255)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "1px solid rgba(0, 0, 0, 0.08)",
+        "sample": "1px solid rgba(0, 0, 0, 0.08)"
+      }
+    }
+  },
+  {
+    "screen": "client-schedule",
+    "element": "模板名称",
+    "properties": {
+      "字号": {
+        "window": "16px",
+        "sample": "16px"
+      },
+      "字重": {
+        "window": "600",
+        "sample": "600"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "24px",
+        "sample": "24px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(25, 25, 25)",
+        "sample": "0px none rgb(25, 25, 25)"
+      }
+    }
+  },
+  {
+    "screen": "client-schedule-form",
+    "element": "表单标题",
+    "properties": {
+      "字号": {
+        "window": "16px",
+        "sample": "16px"
+      },
+      "字重": {
+        "window": "600",
+        "sample": "600"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(25, 25, 25)",
+        "sample": "0px none rgb(25, 25, 25)"
+      }
+    }
+  },
+  {
+    "screen": "client-schedule-form",
+    "element": "表单字段",
+    "properties": {
+      "字号": {
+        "window": "14px",
+        "sample": "14px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "4px 0px",
+        "sample": "4px 0px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "normal",
+        "sample": "normal"
+      },
+      "顶边框": {
+        "window": "0px none rgb(25, 25, 25)",
+        "sample": "0px none rgb(25, 25, 25)"
+      }
+    }
+  },
+  {
+    "screen": "client-dashboard",
+    "element": "指标卡",
+    "properties": {
+      "字号": {
+        "window": "14px",
+        "sample": "14px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "内边距": {
+        "window": "16px",
+        "sample": "16px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgb(250, 250, 250)",
+        "sample": "rgb(250, 250, 250)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(25, 25, 25)",
+        "sample": "0px none rgb(25, 25, 25)"
+      }
+    }
+  },
+  {
+    "screen": "client-dashboard",
+    "element": "任务空提示",
+    "properties": {
+      "字号": {
+        "window": "14px",
+        "sample": "14px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(89, 89, 89)",
+        "sample": "rgb(89, 89, 89)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(89, 89, 89)",
+        "sample": "0px none rgb(89, 89, 89)"
+      }
+    }
+  },
+  {
+    "screen": "client-dashboard",
+    "element": "已完成卡",
+    "properties": {
+      "字号": {
+        "window": "14px",
+        "sample": "14px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "16px",
+        "sample": "16px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgb(255, 255, 255)",
+        "sample": "rgb(255, 255, 255)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(25, 25, 25)",
+        "sample": "0px none rgb(25, 25, 25)"
+      }
+    }
+  },
+  {
+    "screen": "client-projects",
+    "element": "创建入口",
+    "properties": {
+      "字号": {
+        "window": "14px",
+        "sample": "14px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "内边距": {
+        "window": "18px 20px",
+        "sample": "18px 20px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgb(255, 255, 255)",
+        "sample": "rgb(255, 255, 255)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "1px solid rgba(0, 0, 0, 0.14)",
+        "sample": "1px solid rgba(0, 0, 0, 0.14)"
+      }
+    }
+  },
+  {
+    "screen": "client-projects",
+    "element": "项目卡",
+    "properties": {
+      "字号": {
+        "window": "14px",
+        "sample": "14px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "内边距": {
+        "window": "24px 24px 16px",
+        "sample": "24px 24px 16px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgb(255, 255, 255)",
+        "sample": "rgb(255, 255, 255)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "1px solid rgb(230, 230, 230)",
+        "sample": "1px solid rgb(230, 230, 230)"
+      }
+    }
+  },
+  {
+    "screen": "client-projects",
+    "element": "状态计数",
+    "properties": {
+      "字号": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(128, 128, 128)",
+        "sample": "rgb(128, 128, 128)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(128, 128, 128)",
+        "sample": "0px none rgb(128, 128, 128)"
+      }
+    }
+  },
+  {
+    "screen": "client-project-hover",
+    "element": "创建入口",
+    "properties": {
+      "字号": {
+        "window": "14px",
+        "sample": "14px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "内边距": {
+        "window": "18px 20px",
+        "sample": "18px 20px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgb(255, 255, 255)",
+        "sample": "rgb(255, 255, 255)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "1px solid rgba(0, 0, 0, 0.14)",
+        "sample": "1px solid rgba(0, 0, 0, 0.14)"
+      }
+    }
+  },
+  {
+    "screen": "client-project-hover",
+    "element": "项目卡",
+    "properties": {
+      "字号": {
+        "window": "14px",
+        "sample": "14px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "内边距": {
+        "window": "24px 24px 16px",
+        "sample": "24px 24px 16px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgb(255, 255, 255)",
+        "sample": "rgb(255, 255, 255)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "1px solid rgb(230, 230, 230)",
+        "sample": "1px solid rgb(230, 230, 230)"
+      }
+    }
+  },
+  {
+    "screen": "client-project-hover",
+    "element": "状态计数",
+    "properties": {
+      "字号": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(128, 128, 128)",
+        "sample": "rgb(128, 128, 128)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(128, 128, 128)",
+        "sample": "0px none rgb(128, 128, 128)"
+      }
+    }
+  },
+  {
+    "screen": "client-project-hover",
+    "element": "更多操作",
+    "properties": {
+      "字号": {
+        "window": "13.3333px",
+        "sample": "13.3333px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "6px",
+        "sample": "6px"
+      },
+      "内边距": {
+        "window": "4px",
+        "sample": "4px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "normal",
+        "sample": "normal"
+      },
+      "顶边框": {
+        "window": "0px none rgb(25, 25, 25)",
+        "sample": "0px none rgb(25, 25, 25)"
+      }
+    }
+  },
+  {
+    "screen": "client-experts",
+    "element": "文字页签",
+    "properties": {
+      "字号": {
+        "window": "20px",
+        "sample": "20px"
+      },
+      "字重": {
+        "window": "600",
+        "sample": "600"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "32px",
+        "sample": "32px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(25, 25, 25)",
+        "sample": "0px none rgb(25, 25, 25)"
+      }
+    }
+  },
+  {
+    "screen": "client-experts",
+    "element": "分类筛选",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "600",
+        "sample": "600"
+      },
+      "圆角": {
+        "window": "8px",
+        "sample": "8px"
+      },
+      "内边距": {
+        "window": "4px 15px",
+        "sample": "4px 15px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0.05)",
+        "sample": "rgba(0, 0, 0, 0.05)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "1px solid rgba(0, 0, 0, 0)",
+        "sample": "1px solid rgba(0, 0, 0, 0)"
+      }
+    }
+  },
+  {
+    "screen": "client-experts",
+    "element": "专家名片",
+    "properties": {
+      "字号": {
+        "window": "14px",
+        "sample": "14px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "24px",
+        "sample": "24px"
+      },
+      "内边距": {
+        "window": "60px 18px 28px",
+        "sample": "60px 18px 28px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgb(245, 245, 248)",
+        "sample": "rgb(245, 245, 248)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "1px solid rgba(0, 0, 0, 0.08)",
+        "sample": "1px solid rgba(0, 0, 0, 0.08)"
+      }
+    }
+  },
+  {
+    "screen": "client-skills",
+    "element": "页头",
+    "properties": {
+      "字号": {
+        "window": "14px",
+        "sample": "14px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(25, 25, 25)",
+        "sample": "0px none rgb(25, 25, 25)"
+      }
+    }
+  },
+  {
+    "screen": "client-skills",
+    "element": "技能卡",
+    "properties": {
+      "字号": {
+        "window": "14px",
+        "sample": "14px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "内边距": {
+        "window": "20px",
+        "sample": "20px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgb(255, 255, 255)",
+        "sample": "rgb(255, 255, 255)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "1px solid rgba(0, 0, 0, 0.08)",
+        "sample": "1px solid rgba(0, 0, 0, 0.08)"
+      }
+    }
+  },
+  {
+    "screen": "client-skills",
+    "element": "技能名称",
+    "properties": {
+      "字号": {
+        "window": "16px",
+        "sample": "16px"
+      },
+      "字重": {
+        "window": "600",
+        "sample": "600"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(25, 25, 25)",
+        "sample": "0px none rgb(25, 25, 25)"
+      }
+    }
+  },
+  {
+    "screen": "client-connect",
+    "element": "连接器卡片",
+    "properties": {
+      "字号": {
+        "window": "14px",
+        "sample": "14px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "内边距": {
+        "window": "20px 20px 12px",
+        "sample": "20px 20px 12px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgb(255, 255, 255)",
+        "sample": "rgb(255, 255, 255)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "1px solid rgba(0, 0, 0, 0.08)",
+        "sample": "1px solid rgba(0, 0, 0, 0.08)"
+      }
+    }
+  },
+  {
+    "screen": "client-connect",
+    "element": "当前页签",
+    "properties": {
+      "字号": {
+        "window": "20px",
+        "sample": "20px"
+      },
+      "字重": {
+        "window": "600",
+        "sample": "600"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "32px",
+        "sample": "32px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(25, 25, 25)",
+        "sample": "0px none rgb(25, 25, 25)"
+      }
+    }
+  },
+  {
+    "screen": "ide-explorer",
+    "element": "文件树行",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(211, 211, 212)",
+        "sample": "rgb(211, 211, 212)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(211, 211, 212)",
+        "sample": "0px none rgb(211, 211, 212)"
+      }
+    }
+  },
+  {
+    "screen": "ide-explorer",
+    "element": "快捷键帽",
+    "properties": {
+      "字号": {
+        "window": "11px",
+        "sample": "11px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "3px",
+        "sample": "3px"
+      },
+      "内边距": {
+        "window": "3px 5px",
+        "sample": "3px 5px"
+      },
+      "文字色": {
+        "window": "rgb(204, 204, 204)",
+        "sample": "rgb(204, 204, 204)"
+      },
+      "背景色": {
+        "window": "rgba(128, 128, 128, 0.17)",
+        "sample": "rgba(128, 128, 128, 0.17)"
+      },
+      "行高": {
+        "window": "10px",
+        "sample": "10px"
+      },
+      "顶边框": {
+        "window": "1px solid rgba(51, 51, 51, 0.6)",
+        "sample": "1px solid rgba(51, 51, 51, 0.6)"
+      }
+    }
+  },
+  {
+    "screen": "ide-explorer",
+    "element": "状态栏",
+    "properties": {
+      "字号": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(211, 211, 212)",
+        "sample": "rgb(211, 211, 212)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "18.2px",
+        "sample": "18.2px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(211, 211, 212)",
+        "sample": "0px none rgb(211, 211, 212)"
+      }
+    }
+  },
+  {
+    "screen": "ide-editor",
+    "element": "选中页签",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "8px",
+        "sample": "8px"
+      },
+      "内边距": {
+        "window": "0px 0px 0px 10px",
+        "sample": "0px 0px 0px 10px"
+      },
+      "文字色": {
+        "window": "rgb(255, 255, 255)",
+        "sample": "rgb(255, 255, 255)"
+      },
+      "背景色": {
+        "window": "color(srgb 1 1 1 / 0.08)",
+        "sample": "color(srgb 1 1 1 / 0.08)"
+      },
+      "行高": {
+        "window": "18.2px",
+        "sample": "18.2px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(255, 255, 255)",
+        "sample": "0px none rgb(255, 255, 255)"
+      }
+    }
+  },
+  {
+    "screen": "ide-editor",
+    "element": "文件路径",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(211, 211, 212)",
+        "sample": "rgb(211, 211, 212)"
+      },
+      "背景色": {
+        "window": "rgb(19, 20, 22)",
+        "sample": "rgb(19, 20, 22)"
+      },
+      "行高": {
+        "window": "18.2px",
+        "sample": "18.2px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(211, 211, 212)",
+        "sample": "0px none rgb(211, 211, 212)"
+      }
+    }
+  },
+  {
+    "screen": "ide-editor",
+    "element": "代码行",
+    "properties": {
+      "字号": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(212, 212, 212)",
+        "sample": "rgb(212, 212, 212)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "18px",
+        "sample": "18px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(212, 212, 212)",
+        "sample": "0px none rgb(212, 212, 212)"
+      }
+    }
+  },
+  {
+    "screen": "ide-editor",
+    "element": "行号",
+    "properties": {
+      "字号": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(198, 198, 198)",
+        "sample": "rgb(198, 198, 198)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "18px",
+        "sample": "18px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(198, 198, 198)",
+        "sample": "0px none rgb(198, 198, 198)"
+      }
+    }
+  },
+  {
+    "screen": "ide-editor-light",
+    "element": "选中页签",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "8px",
+        "sample": "8px"
+      },
+      "内边距": {
+        "window": "0px 0px 0px 10px",
+        "sample": "0px 0px 0px 10px"
+      },
+      "文字色": {
+        "window": "rgb(25, 25, 25)",
+        "sample": "rgb(25, 25, 25)"
+      },
+      "背景色": {
+        "window": "color(srgb 0.776471 0.776471 0.776471 / 0.101961)",
+        "sample": "color(srgb 0.776471 0.776471 0.776471 / 0.101961)"
+      },
+      "行高": {
+        "window": "18.2px",
+        "sample": "18.2px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(25, 25, 25)",
+        "sample": "0px none rgb(25, 25, 25)"
+      }
+    }
+  },
+  {
+    "screen": "ide-editor-light",
+    "element": "代码行",
+    "properties": {
+      "字号": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(0, 0, 0)",
+        "sample": "rgb(0, 0, 0)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "18px",
+        "sample": "18px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(0, 0, 0)",
+        "sample": "0px none rgb(0, 0, 0)"
+      }
+    }
+  },
+  {
+    "screen": "ide-editor-light",
+    "element": "状态栏",
+    "properties": {
+      "字号": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(69, 71, 77)",
+        "sample": "rgb(69, 71, 77)"
+      },
+      "背景色": {
+        "window": "rgb(230, 235, 240)",
+        "sample": "rgb(230, 235, 240)"
+      },
+      "行高": {
+        "window": "18.2px",
+        "sample": "18.2px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(69, 71, 77)",
+        "sample": "0px none rgb(69, 71, 77)"
+      }
+    }
+  },
+  {
+    "screen": "ide-agent",
+    "element": "辅助侧栏",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(69, 71, 77)",
+        "sample": "rgb(69, 71, 77)"
+      },
+      "背景色": {
+        "window": "rgb(240, 240, 240)",
+        "sample": "rgb(240, 240, 240)"
+      },
+      "行高": {
+        "window": "18.2px",
+        "sample": "18.2px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(69, 71, 77)",
+        "sample": "0px none rgb(69, 71, 77)"
+      }
+    }
+  },
+  {
+    "screen": "ide-agent",
+    "element": "工作台模式切换",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "8px",
+        "sample": "8px"
+      },
+      "内边距": {
+        "window": "0px 8px",
+        "sample": "0px 8px"
+      },
+      "文字色": {
+        "window": "rgba(51, 51, 51, 0.6)",
+        "sample": "rgba(51, 51, 51, 0.6)"
+      },
+      "背景色": {
+        "window": "rgb(245, 245, 245)",
+        "sample": "rgb(245, 245, 245)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "0px none rgba(51, 51, 51, 0.6)",
+        "sample": "0px none rgba(51, 51, 51, 0.6)"
+      }
+    }
+  },
+  {
+    "screen": "ide-find",
+    "element": "查找面板",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "0px 0px 4px 4px",
+        "sample": "0px 0px 4px 4px"
+      },
+      "内边距": {
+        "window": "0px 4px 0px 9px",
+        "sample": "0px 4px 0px 9px"
+      },
+      "文字色": {
+        "window": "rgb(211, 211, 212)",
+        "sample": "rgb(211, 211, 212)"
+      },
+      "背景色": {
+        "window": "rgb(26, 26, 26)",
+        "sample": "rgb(26, 26, 26)"
+      },
+      "行高": {
+        "window": "19px",
+        "sample": "19px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(211, 211, 212)",
+        "sample": "0px none rgb(211, 211, 212)"
+      }
+    }
+  },
+  {
+    "screen": "ide-find",
+    "element": "匹配计数",
+    "properties": {
+      "字号": {
+        "window": "12px",
+        "sample": "12px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "2px 0px 0px 2px",
+        "sample": "2px 0px 0px 2px"
+      },
+      "文字色": {
+        "window": "rgb(211, 211, 212)",
+        "sample": "rgb(211, 211, 212)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "23px",
+        "sample": "23px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(211, 211, 212)",
+        "sample": "0px none rgb(211, 211, 212)"
+      }
+    }
+  },
+  {
+    "screen": "ide-search",
+    "element": "搜索区",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(211, 211, 212)",
+        "sample": "rgb(211, 211, 212)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "18.2px",
+        "sample": "18.2px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(211, 211, 212)",
+        "sample": "0px none rgb(211, 211, 212)"
+      }
+    }
+  },
+  {
+    "screen": "ide-search",
+    "element": "活动栏",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(211, 211, 212)",
+        "sample": "rgb(211, 211, 212)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "18.2px",
+        "sample": "18.2px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(211, 211, 212)",
+        "sample": "0px none rgb(211, 211, 212)"
+      }
+    }
+  },
+  {
+    "screen": "ide-commands",
+    "element": "命令弹层",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "8px",
+        "sample": "8px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(211, 211, 212)",
+        "sample": "rgb(211, 211, 212)"
+      },
+      "背景色": {
+        "window": "rgb(38, 39, 41)",
+        "sample": "rgb(38, 39, 41)"
+      },
+      "行高": {
+        "window": "18.2px",
+        "sample": "18.2px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(211, 211, 212)",
+        "sample": "0px none rgb(211, 211, 212)"
+      }
+    }
+  },
+  {
+    "screen": "ide-commands",
+    "element": "过滤字段",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "内边距": {
+        "window": "4px 6px",
+        "sample": "4px 6px"
+      },
+      "文字色": {
+        "window": "rgb(211, 211, 212)",
+        "sample": "rgb(211, 211, 212)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "18.2px",
+        "sample": "18.2px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(211, 211, 212)",
+        "sample": "0px none rgb(211, 211, 212)"
+      }
+    }
+  },
+  {
+    "screen": "ide-commands",
+    "element": "当前选项",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "4px",
+        "sample": "4px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(255, 255, 255)",
+        "sample": "rgb(255, 255, 255)"
+      },
+      "背景色": {
+        "window": "rgba(131, 77, 240, 0.12)",
+        "sample": "rgba(131, 77, 240, 0.12)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(255, 255, 255)",
+        "sample": "0px none rgb(255, 255, 255)"
+      }
+    }
+  },
+  {
+    "screen": "ide-themes",
+    "element": "选择器",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "8px",
+        "sample": "8px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(211, 211, 212)",
+        "sample": "rgb(211, 211, 212)"
+      },
+      "背景色": {
+        "window": "rgb(38, 39, 41)",
+        "sample": "rgb(38, 39, 41)"
+      },
+      "行高": {
+        "window": "18.2px",
+        "sample": "18.2px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(211, 211, 212)",
+        "sample": "0px none rgb(211, 211, 212)"
+      }
+    }
+  },
+  {
+    "screen": "ide-themes",
+    "element": "主题分组",
+    "properties": {
+      "字号": {
+        "window": "13px",
+        "sample": "13px"
+      },
+      "字重": {
+        "window": "400",
+        "sample": "400"
+      },
+      "圆角": {
+        "window": "3px",
+        "sample": "3px"
+      },
+      "内边距": {
+        "window": "0px",
+        "sample": "0px"
+      },
+      "文字色": {
+        "window": "rgb(211, 211, 212)",
+        "sample": "rgb(211, 211, 212)"
+      },
+      "背景色": {
+        "window": "rgba(0, 0, 0, 0)",
+        "sample": "rgba(0, 0, 0, 0)"
+      },
+      "行高": {
+        "window": "22px",
+        "sample": "22px"
+      },
+      "顶边框": {
+        "window": "0px none rgb(211, 211, 212)",
+        "sample": "0px none rgb(211, 211, 212)"
+      }
+    }
+  }
+]

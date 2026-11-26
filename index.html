@@ -1,28 +1,33 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>码道 Desktop &amp; Web 设计系统</title>
-<meta http-equiv="refresh" content="0; url=./design-system.html">
-<link rel="canonical" href="./design-system.html">
-<style>
-  html,body{margin:0;height:100%}
-  body{display:flex;align-items:center;justify-content:center;
-    font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei UI',sans-serif;
-    background:#fafafa;color:#171717}
-  .box{text-align:center;line-height:1.6}
-  .dot{width:8px;height:8px;border-radius:999px;background:#834df0;display:inline-block;margin-right:8px}
-  a{color:#6f3cd8}
-  p{color:#4d4d4d;font-size:14px}
-</style>
+<title>码道设计系统</title>
+<link rel="icon" type="image/svg+xml" href="library/assets/codearts-ide-logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="client/tokens.css">
+<link rel="stylesheet" href="library/site.css">
+<link rel="stylesheet" href="library/windows.css">
 </head>
 <body>
-  <div class="box">
-    <p><span class="dot"></span>码道 Desktop &amp; Web 设计系统</p>
-    <p>正在跳转到规范页……若未自动跳转，请点击
-      <a href="./design-system.html">design-system.html</a></p>
-  </div>
-  <script>location.replace("./design-system.html");</script>
+<div class="shell">
+ <aside class="side" id="side" aria-label="导航"></aside>
+ <div class="panel">
+  <div class="topbar" id="topbar"></div>
+  <main><div id="main"></div></main>
+ </div>
+</div>
+<div class="scrim"></div>
+<div class="cmdk" id="cmdk" hidden><div role="dialog" aria-label="搜索"><input placeholder="搜索页面与组件" aria-label="搜索页面与组件"><ul></ul></div></div>
+<script src="library/data.js"></script>
+<script src="library/components.js"></script>
+<script src="library/screens.js"></script>
+<script src="library/review.js"></script>
+<script src="library/window-layout.js"></script>
+<script src="library/windows.js"></script>
+<script src="library/site.js"></script>
 </body>
 </html>

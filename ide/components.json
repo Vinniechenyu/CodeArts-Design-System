@@ -1,0 +1,1345 @@
+[
+  {
+    "name": "工作台按钮",
+    "group": "基础控件",
+    "note": "主次操作分别读取工作台按钮前景、背景与悬停主题键。",
+    "html": "<div class=\"monaco-workbench row\"><button class=\"monaco-button monaco-text-button\">打开文件</button><button class=\"monaco-button monaco-text-button secondary\">取消</button></div>",
+    "css": ".monaco-text-button { box-sizing: border-box;\n  display: flex;\n  width: 100%;\n  padding: 4px 8px;\n  border-radius: 4px;\n  text-align: center;\n  cursor: pointer;\n  justify-content: center;\n  align-items: center;\n  border: 1px solid var(--vscode-button-border, transparent);\n  line-height: 16px;\n  font-size: 12px;\n  overflow-wrap: normal; }\n.monaco-text-button:hover { text-decoration: none !important; }\nwidth: 100%;\n  border-radius: 3px;\n  padding: 2px 6px 2px 2px;\n  user-select: none;\n  &.monaco-button { display: flex;\n    align-items: center;\n    border: 0; }\ndisplay: flex;\n    column-gap: 4px;\n    align-items: center;\n    .monaco-button { overflow-wrap: break-word;\n      width: inherit; }\npadding: 2px 6px 2px 2px;\n    &.monaco-button { width: fit-content;\n      outline: none;\n      gap: 4px; }\n.monaco-button { padding: 4px 6px 4px 0px;\n    border-radius: 2px;\n    border: none;\n    background-color: unset;\n    color: var(--vscode-foreground); }\n.monaco-button:focus-visible { outline-offset: -1px !important; }\npadding: 8px 12px;\n  display: flex;\n  gap: 6px;\n  .monaco-button { width: fit-content; }\n.monaco-button { display: inline-block;\n    width: initial; }\n.monaco-text-button { padding: 0 6px;\n    font-size: 12px;\n    white-space: nowrap; }\n.monaco-workbench { font-size: 13px;\n  line-height: 1.4em;\n  position: relative;\n  inset: 0;\n  z-index: 1;\n  overflow: hidden;\n  color: var(--vscode-foreground); }\n.monaco-workbench img { border: 0; }\n.monaco-workbench label { cursor: pointer; }\n.monaco-workbench a { text-decoration: none; }\n.monaco-workbench p > a { text-decoration: var(--text-link-decoration); }\n.monaco-workbench a:active { color: inherit;\n  background-color: inherit; }\n.monaco-workbench input { color: inherit;\n  font-family: inherit;\n  font-size: 100%; }\n.monaco-workbench table { color: inherit;\n  font-size: inherit; }\n.monaco-workbench input::placeholder { color: var(--vscode-input-placeholderForeground); }\n.monaco-workbench input::-webkit-input-placeholder { color: var(--vscode-input-placeholderForeground); }\n.monaco-workbench input::-moz-placeholder { color: var(--vscode-input-placeholderForeground); }\n.monaco-workbench textarea::placeholder { color: var(--vscode-input-placeholderForeground); }\n.monaco-workbench textarea::-webkit-input-placeholder { color: var(--vscode-input-placeholderForeground); }\n.monaco-workbench textarea::-moz-placeholder { color: var(--vscode-input-placeholderForeground); }\n.monaco-workbench select { font-family: inherit;\n  appearance: none;\n  -webkit-appearance: none;\n  -moz-appearance: none;\n  border: 1px solid; }\n.monaco-workbench [tabindex=\"0\"]:focus { outline-width: 0px; }\n.monaco-workbench [tabindex=\"-1\"]:focus { outline-width: 1px;\n  outline-style: solid;\n  outline-offset: -1px;\n  outline-color: var(--vscode-focusBorder);\n  opacity: 1; }\n.monaco-workbench input[type=checkbox]:focus { outline-offset: 2px; }\n.monaco-workbench [tabindex=\"0\"]:active { outline: 0 !important; }",
+    "rules": [
+      {
+        "selector": ".monaco-text-button",
+        "declarations": "padding: 0 6px;\n    font-size: 12px;\n    white-space: nowrap;"
+      },
+      {
+        "selector": ".monaco-text-button:hover",
+        "declarations": "text-decoration: none !important;"
+      },
+      {
+        "selector": "width: 100%;\n  border-radius: 3px;\n  padding: 2px 6px 2px 2px;\n  user-select: none;\n  &.monaco-button",
+        "declarations": "display: flex;\n    align-items: center;\n    border: 0;"
+      },
+      {
+        "selector": "display: flex;\n    column-gap: 4px;\n    align-items: center;\n    .monaco-button",
+        "declarations": "overflow-wrap: break-word;\n      width: inherit;"
+      },
+      {
+        "selector": "padding: 2px 6px 2px 2px;\n    &.monaco-button",
+        "declarations": "width: fit-content;\n      outline: none;\n      gap: 4px;"
+      },
+      {
+        "selector": ".monaco-button",
+        "declarations": "display: inline-block;\n    width: initial;"
+      },
+      {
+        "selector": ".monaco-button:focus-visible",
+        "declarations": "outline-offset: -1px !important;"
+      },
+      {
+        "selector": "padding: 8px 12px;\n  display: flex;\n  gap: 6px;\n  .monaco-button",
+        "declarations": "width: fit-content;"
+      },
+      {
+        "selector": ".monaco-workbench",
+        "declarations": "font-size: 13px;\n  line-height: 1.4em;\n  position: relative;\n  inset: 0;\n  z-index: 1;\n  overflow: hidden;\n  color: var(--vscode-foreground);"
+      },
+      {
+        "selector": ".monaco-workbench img",
+        "declarations": "border: 0;"
+      },
+      {
+        "selector": ".monaco-workbench label",
+        "declarations": "cursor: pointer;"
+      },
+      {
+        "selector": ".monaco-workbench a",
+        "declarations": "text-decoration: none;"
+      },
+      {
+        "selector": ".monaco-workbench p > a",
+        "declarations": "text-decoration: var(--text-link-decoration);"
+      },
+      {
+        "selector": ".monaco-workbench a:active",
+        "declarations": "color: inherit;\n  background-color: inherit;"
+      },
+      {
+        "selector": ".monaco-workbench input",
+        "declarations": "color: inherit;\n  font-family: inherit;\n  font-size: 100%;"
+      },
+      {
+        "selector": ".monaco-workbench table",
+        "declarations": "color: inherit;\n  font-size: inherit;"
+      },
+      {
+        "selector": ".monaco-workbench input::placeholder",
+        "declarations": "color: var(--vscode-input-placeholderForeground);"
+      },
+      {
+        "selector": ".monaco-workbench input::-webkit-input-placeholder",
+        "declarations": "color: var(--vscode-input-placeholderForeground);"
+      },
+      {
+        "selector": ".monaco-workbench input::-moz-placeholder",
+        "declarations": "color: var(--vscode-input-placeholderForeground);"
+      },
+      {
+        "selector": ".monaco-workbench textarea::placeholder",
+        "declarations": "color: var(--vscode-input-placeholderForeground);"
+      },
+      {
+        "selector": ".monaco-workbench textarea::-webkit-input-placeholder",
+        "declarations": "color: var(--vscode-input-placeholderForeground);"
+      },
+      {
+        "selector": ".monaco-workbench textarea::-moz-placeholder",
+        "declarations": "color: var(--vscode-input-placeholderForeground);"
+      },
+      {
+        "selector": ".monaco-workbench select",
+        "declarations": "font-family: inherit;\n  appearance: none;\n  -webkit-appearance: none;\n  -moz-appearance: none;\n  border: 1px solid;"
+      },
+      {
+        "selector": ".monaco-workbench [tabindex=\"0\"]:focus",
+        "declarations": "outline-width: 0px;"
+      },
+      {
+        "selector": ".monaco-workbench [tabindex=\"-1\"]:focus,\n.monaco-workbench .synthetic-focus,\n.monaco-workbench select:focus,\n.monaco-workbench input[type=button]:focus,\n.monaco-workbench input[type=text]:focus,\n.monaco-workbench button:focus,\n.monaco-workbench textarea:focus,\n.monaco-workbench input[type=search]:focus,\n.monaco-workbench input[type=checkbox]:focus",
+        "declarations": "outline-width: 1px;\n  outline-style: solid;\n  outline-offset: -1px;\n  outline-color: var(--vscode-focusBorder);\n  opacity: 1;"
+      },
+      {
+        "selector": ".monaco-workbench input[type=checkbox]:focus",
+        "declarations": "outline-offset: 2px;"
+      },
+      {
+        "selector": ".monaco-workbench [tabindex=\"0\"]:active,\n.monaco-workbench [tabindex=\"-1\"]:active,\n.monaco-workbench select:active,\n.monaco-workbench input[type=button]:active,\n.monaco-workbench input[type=checkbox]:active",
+        "declarations": "outline: 0 !important;"
+      }
+    ],
+    "source": "out/vs/workbench/workbench.desktop.main.css",
+    "captured": false,
+    "calibrated": false
+  },
+  {
+    "name": "快捷键标签",
+    "group": "基础控件",
+    "note": "组合键由多个独立键帽构成，复用键帽背景、底边和前景主题。",
+    "html": "<div class=\"monaco-keybinding\"><span class=\"monaco-keybinding-key\">⌘</span><span class=\"monaco-keybinding-key\">⇧</span><span class=\"monaco-keybinding-key\">P</span></div>",
+    "css": ".monaco-keybinding { display: flex;\n  align-items: center;\n  line-height: 10px; }\n.monaco-keybinding > .monaco-keybinding-key { display: inline-flex;\n  align-items: center;\n  border-style: solid;\n  border-width: 1px;\n  border-radius: 3px;\n  justify-content: center;\n  min-width: 12px;\n  font-size: 11px;\n  padding: 3px 5px;\n  margin: 0 2px; }\n.monaco-keybinding > .monaco-keybinding-key:first-child { margin-left: 0; }\n.monaco-keybinding > .monaco-keybinding-key:last-child { margin-right: 0; }\n.monaco-keybinding-key { font-size: 11px;\n        padding: 1px 2px 2px 2px; }\ncolor: var(--vscode-editorActionList-foreground);\n  font-size: 13px;\n  padding: 0 4px;\n  line-height: 28px;\n  display: flex;\n  gap: 4px;\n  align-items: center;\n  border-radius: 3px;\n  cursor: pointer;\n  .monaco-keybinding-key { font-size: 13px;\n    opacity: 0.7; }\ntransparent);\n    outline-offset: -1px;\n    .monaco-keybinding-key { color: var(--vscode-editorActionList-focusForeground); }",
+    "rules": [
+      {
+        "selector": ".monaco-keybinding",
+        "declarations": "display: flex;\n  align-items: center;\n  line-height: 10px;"
+      },
+      {
+        "selector": ".monaco-keybinding > .monaco-keybinding-key",
+        "declarations": "display: inline-flex;\n  align-items: center;\n  border-style: solid;\n  border-width: 1px;\n  border-radius: 3px;\n  justify-content: center;\n  min-width: 12px;\n  font-size: 11px;\n  padding: 3px 5px;\n  margin: 0 2px;"
+      },
+      {
+        "selector": ".monaco-keybinding > .monaco-keybinding-key:first-child",
+        "declarations": "margin-left: 0;"
+      },
+      {
+        "selector": ".monaco-keybinding > .monaco-keybinding-key:last-child",
+        "declarations": "margin-right: 0;"
+      },
+      {
+        "selector": ".monaco-keybinding-key",
+        "declarations": "font-size: 11px;\n        padding: 1px 2px 2px 2px;"
+      },
+      {
+        "selector": "color: var(--vscode-editorActionList-foreground);\n  font-size: 13px;\n  padding: 0 4px;\n  line-height: 28px;\n  display: flex;\n  gap: 4px;\n  align-items: center;\n  border-radius: 3px;\n  cursor: pointer;\n  .monaco-keybinding-key",
+        "declarations": "font-size: 13px;\n    opacity: 0.7;"
+      },
+      {
+        "selector": "background: var(--vscode-editorActionList-focusBackground);\n    color: var(--vscode-editorActionList-focusForeground);\n    outline: 1px solid var(--vscode-menu-selectionBorder, transparent);\n    outline-offset: -1px;\n    .monaco-keybinding-key",
+        "declarations": "color: var(--vscode-editorActionList-focusForeground);"
+      }
+    ],
+    "source": "out/vs/workbench/workbench.desktop.main.css",
+    "runtimeCSS": ":host([theme=dark]) .monaco-keybinding-key{background:rgba(128,128,128,.17);color:#ccc}:host([theme=dark]) .monaco-keybinding-key{border-top-color:rgba(51,51,51,.6)}",
+    "captured": false,
+    "calibrated": true
+  },
+  {
+    "name": "计数徽标",
+    "group": "数据展示",
+    "note": "紧凑数字徽标适用于树分组与面板计数。展示一位和两位数字。",
+    "html": "<div class=\"row\"><span>问题</span><span class=\"monaco-count-badge\">3</span><span>引用</span><span class=\"monaco-count-badge\">12</span></div>",
+    "css": ".monaco-count-badge { padding: 3px 5px;\n  border-radius: 11px;\n  font-size: 11px;\n  min-width: 18px;\n  min-height: 18px;\n  line-height: 11px;\n  font-weight: normal;\n  text-align: center;\n  display: inline-block;\n  box-sizing: border-box; }",
+    "rules": [
+      {
+        "selector": ".monaco-count-badge",
+        "declarations": "padding: 3px 5px;\n  border-radius: 11px;\n  font-size: 11px;\n  min-width: 18px;\n  min-height: 18px;\n  line-height: 11px;\n  font-weight: normal;\n  text-align: center;\n  display: inline-block;\n  box-sizing: border-box;"
+      }
+    ],
+    "source": "out/vs/workbench/workbench.desktop.main.css",
+    "captured": false,
+    "calibrated": false
+  },
+  {
+    "name": "面包屑",
+    "group": "导航与选择",
+    "note": "路径按层级排列，定位工作区中的文件。",
+    "html": "<div class=\"monaco-breadcrumbs\"><span class=\"monaco-breadcrumb-item\">src</span> › <span class=\"monaco-breadcrumb-item\">views</span> › <span class=\"monaco-breadcrumb-item\">Editor.ts</span></div>",
+    "css": ".monaco-breadcrumbs { user-select: none;\n  -webkit-user-select: none;\n  display: flex;\n  flex-direction: row;\n  flex-wrap: nowrap;\n  justify-content: flex-start;\n  outline-style: none;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.05); }\n.monaco-breadcrumbs .monaco-breadcrumb-item { display: flex;\n  align-items: center;\n  flex: 0 1 auto;\n  white-space: nowrap;\n  cursor: pointer;\n  align-self: center;\n  height: 100%;\n  outline: none; }\n.monaco-breadcrumbs .monaco-breadcrumb-item:first-of-type::before { content: \" \"; }",
+    "rules": [
+      {
+        "selector": ".monaco-breadcrumbs",
+        "declarations": "user-select: none;\n  -webkit-user-select: none;\n  display: flex;\n  flex-direction: row;\n  flex-wrap: nowrap;\n  justify-content: flex-start;\n  outline-style: none;\n  border-bottom: 1px solid rgba(255, 255, 255, 0.05);"
+      },
+      {
+        "selector": ".monaco-breadcrumbs .monaco-breadcrumb-item",
+        "declarations": "display: flex;\n  align-items: center;\n  flex: 0 1 auto;\n  white-space: nowrap;\n  cursor: pointer;\n  align-self: center;\n  height: 100%;\n  outline: none;"
+      },
+      {
+        "selector": ".monaco-breadcrumbs .monaco-breadcrumb-item:first-of-type::before",
+        "declarations": "content: \" \";"
+      }
+    ],
+    "source": "out/vs/workbench/workbench.desktop.main.css",
+    "runtimeCSS": ".monaco-breadcrumbs{background:var(--vscode-editor-background)}",
+    "captured": false,
+    "calibrated": true
+  },
+  {
+    "name": "行内模式选择",
+    "group": "Agent 对话",
+    "note": "普通、展开和禁用触发器使用同一尺寸。展开项获得胶囊形背景。",
+    "html": "<div class=\"inline-chat-select row\"><span class=\"inline-chat-select-selector\">提问 ⌄</span><span class=\"inline-chat-select-selector expand\">编辑 ⌃</span><span class=\"inline-chat-select-selector disabled\">不可用</span></div>",
+    "css": ".inline-chat-select { position:relative;font-size:12px;display:flex;align-items:center;color:var(--vscode-webview-font) }\n.inline-chat-select-selector { height:20px;padding:1px 2px 1px 6px;line-height:18px;cursor:pointer }\n.inline-chat-select-selector.expand { border-radius:100px;background:var(--devui-list-item-hover-bg) }\n.inline-chat-select-selector.disabled { color:#acacad99;cursor:none }",
+    "rules": [
+      {
+        "selector": ".inline-chat-select[data-v-2e22dfde]",
+        "declarations": "position:relative;font-size:12px;display:flex;align-items:center;color:var(--vscode-webview-font)"
+      },
+      {
+        "selector": ".inline-chat-select-selector[data-v-2e22dfde]",
+        "declarations": "height:20px;padding:1px 2px 1px 6px;line-height:18px;cursor:pointer"
+      },
+      {
+        "selector": ".inline-chat-select-selector.expand[data-v-2e22dfde]",
+        "declarations": "border-radius:100px;background:var(--devui-list-item-hover-bg)"
+      },
+      {
+        "selector": ".inline-chat-select-selector.disabled[data-v-2e22dfde]",
+        "declarations": "color:#acacad99;cursor:none"
+      }
+    ],
+    "source": "extensions/huaweicloud.codearts-snap/dist/assets/InlineChat-Aw40SQHa.css",
+    "captured": false,
+    "calibrated": false
+  },
+  {
+    "name": "行内提问",
+    "group": "Agent 对话",
+    "note": "将提问标题与可滚动的上下文内容放在同一容器，适合局部代码问答。",
+    "html": "<div class=\"inline-chat-question\"><b class=\"inline-chat-question-title\">解释所选代码</b><div class=\"inline-chat-question-content\">这个函数如何处理空值？</div></div>",
+    "css": ".inline-chat-question { overflow:hidden }\n.inline-chat-question-title { margin:8px 12px;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1 }\n.inline-chat-question-content { max-height:594px;overflow:auto;padding:0 12px 8px }",
+    "rules": [
+      {
+        "selector": ".inline-chat-question[data-v-a19fc4c7]",
+        "declarations": "overflow:hidden"
+      },
+      {
+        "selector": ".inline-chat-question-title[data-v-a19fc4c7]",
+        "declarations": "margin:8px 12px;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1"
+      },
+      {
+        "selector": ".inline-chat-question-content[data-v-a19fc4c7]",
+        "declarations": "max-height:594px;overflow:auto;padding:0 12px 8px"
+      }
+    ],
+    "source": "extensions/huaweicloud.codearts-snap/dist/assets/InlineChat-Aw40SQHa.css",
+    "captured": false,
+    "calibrated": false
+  },
+  {
+    "name": "上下文标签",
+    "group": "Agent 对话",
+    "note": "用紧凑标签引用文件和其他上下文对象。",
+    "html": "<div class=\"row\"><span class=\"module-tag-item\">index.ts</span><span class=\"module-tag-item\">README.md</span></div>",
+    "css": ".module-tag-item { padding:1px 4px;margin-bottom:1px;background-color:#986bef33;border-radius:4px;border:none!important }",
+    "rules": [
+      {
+        "selector": ".module-tag-item[data-v-83259d09]",
+        "declarations": "padding:1px 4px;margin-bottom:1px;background-color:#986bef33;border-radius:4px;border:none!important"
+      }
+    ],
+    "source": "extensions/huaweicloud.codearts-snap/dist/assets/ModuleTagsBar-CQPEcMUe.css",
+    "captured": false,
+    "calibrated": false
+  },
+  {
+    "name": "审批模式",
+    "group": "Agent 对话",
+    "note": "常规与警告标签共用触发器结构。警告态通过文字颜色区分授权级别。",
+    "html": "<div class=\"approval-mode-select row\"><span class=\"approval-trigger\"><span class=\"approval-label\">请求审批 ⌄</span></span><span class=\"approval-trigger\"><span class=\"approval-label is-warning\">自动批准 ⌄</span></span></div>",
+    "css": ".approval-mode-select { position:relative;display:flex;align-items:center }\n.approval-mode-select .approval-label { display:none }\n.approval-trigger { padding:3px 8px;border-radius:6px;cursor:pointer;-webkit-user-select:none;-moz-user-select:none;user-select:none }\n.approval-trigger:hover { background:var(--devui-list-item-hover-bg) }\n.approval-trigger .approval-label { color:#b3b3b3;font-size:var(--devui-font-size-sub-title);margin-bottom:1px;line-height:100% }\n.approval-trigger .approval-label.is-warning { color:#f80 }",
+    "rules": [
+      {
+        "selector": ".approval-mode-select[data-v-7e8ea23a]",
+        "declarations": "position:relative;display:flex;align-items:center"
+      },
+      {
+        "selector": ".approval-mode-select .approval-label[data-v-7e8ea23a],.approval-mode-select .approval-arrow[data-v-7e8ea23a]",
+        "declarations": "display:none"
+      },
+      {
+        "selector": ".approval-trigger[data-v-7e8ea23a]",
+        "declarations": "padding:3px 8px;border-radius:6px;cursor:pointer;-webkit-user-select:none;-moz-user-select:none;user-select:none"
+      },
+      {
+        "selector": ".approval-trigger[data-v-7e8ea23a]:hover",
+        "declarations": "background:var(--devui-list-item-hover-bg)"
+      },
+      {
+        "selector": ".approval-trigger .approval-label[data-v-7e8ea23a]",
+        "declarations": "color:#b3b3b3;font-size:var(--devui-font-size-sub-title);margin-bottom:1px;line-height:100%"
+      },
+      {
+        "selector": ".approval-trigger .approval-label.is-warning[data-v-7e8ea23a]",
+        "declarations": "color:#f80"
+      }
+    ],
+    "source": "extensions/huaweicloud.codearts-snap/dist/assets/ApprovalModeSelect-0Nku7Ulb.css",
+    "captured": false,
+    "calibrated": false
+  },
+  {
+    "name": "项目选择器",
+    "group": "导航与选择",
+    "note": "触发器包含当前项目和展开标记，禁用时降低透明度。",
+    "html": "<div class=\"stack\"><div class=\"project-selector__trigger\"><span class=\"project-selector__name\">CodeArts Workspace</span><span class=\"project-selector__arrow\">⌄</span></div><div class=\"project-selector__trigger project-selector__trigger--disabled\">项目不可用</div></div>",
+    "css": ".project-selector__trigger { display:flex;align-items:center;gap:4px;padding:8px 12px;cursor:pointer;border-radius:var(--devui-border-radius, 2px);transition:background-color .2s ease }\n.project-selector__trigger:hover { background-color:var(--devui-area, #f5f5f5) }\n.project-selector__trigger--disabled { cursor:not-allowed;opacity:.6 }\n.project-selector__name { color:var(--devui-aide-text, #8a8e99);font-size:var(--devui-font-size, 12px);max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap }\n.project-selector__arrow { color:var(--devui-aide-text, #8a8e99);font-size:var(--devui-font-size-icon, 16px);width:8px;height:8px;margin-top:2px }",
+    "rules": [
+      {
+        "selector": ".project-selector__trigger",
+        "declarations": "display:flex;align-items:center;gap:4px;padding:8px 12px;cursor:pointer;border-radius:var(--devui-border-radius, 2px);transition:background-color .2s ease"
+      },
+      {
+        "selector": ".project-selector__trigger:hover",
+        "declarations": "background-color:var(--devui-area, #f5f5f5)"
+      },
+      {
+        "selector": ".project-selector__trigger--disabled",
+        "declarations": "cursor:not-allowed;opacity:.6"
+      },
+      {
+        "selector": ".project-selector__name",
+        "declarations": "color:var(--devui-aide-text, #8a8e99);font-size:var(--devui-font-size, 12px);max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap"
+      },
+      {
+        "selector": ".project-selector__arrow",
+        "declarations": "color:var(--devui-aide-text, #8a8e99);font-size:var(--devui-font-size-icon, 16px);width:8px;height:8px;margin-top:2px"
+      }
+    ],
+    "source": "extensions/huaweicloud.codearts-snap/dist/assets/SnapChat-DqA1clga.css",
+    "captured": false,
+    "calibrated": false
+  },
+  {
+    "name": "图标操作项",
+    "group": "基础控件",
+    "note": "图标和名称构成同一点击目标，禁用态同步调整光标和前景色。",
+    "html": "<div class=\"row\"><span class=\"operate-container\"><i class=\"icon\">＋</i><span class=\"icon-name\">添加</span></span><span class=\"operate-container disabled\"><i class=\"icon\">−</i><span class=\"icon-name\">移除</span></span></div>",
+    "css": ".operate-container { min-width:32px;min-height:32px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;border-radius:var(--devui-border-radius, 2px);padding:0 8px }\n.operate-container.disabled { cursor:not-allowed;color:var(--devui-disabled-text, #adb0b8) }\n.operate-container.disabled .icon { color:var(--devui-disabled-text, #adb0b8) }\n.operate-container .icon { color:var(--devui-icon-fill, #252b3a);font-size:var(--devui-font-size-icon, 16px) }\n.operate-container:not(.disabled):hover { background-color:#ebebeb }\n.operate-container:not(.disabled):hover .icon { color:var(--devui-text, #252b3a) }\n.operate-container .icon-name { position:relative;color:var(--devui-aide-text, #8a8e99);font-size:var(--devui-font-size, 12px);margin:0 0 0 8px;top:-2px;flex-shrink:0 }",
+    "rules": [
+      {
+        "selector": ".operate-container[data-v-9d9179a1]",
+        "declarations": "min-width:32px;min-height:32px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;border-radius:var(--devui-border-radius, 2px);padding:0 8px"
+      },
+      {
+        "selector": ".operate-container.disabled[data-v-9d9179a1]",
+        "declarations": "cursor:not-allowed;color:var(--devui-disabled-text, #adb0b8)"
+      },
+      {
+        "selector": ".operate-container.disabled .icon[data-v-9d9179a1]",
+        "declarations": "color:var(--devui-disabled-text, #adb0b8)"
+      },
+      {
+        "selector": ".operate-container .icon[data-v-9d9179a1]",
+        "declarations": "color:var(--devui-icon-fill, #252b3a);font-size:var(--devui-font-size-icon, 16px)"
+      },
+      {
+        "selector": ".operate-container[data-v-9d9179a1]:not(.disabled):hover",
+        "declarations": "background-color:#ebebeb"
+      },
+      {
+        "selector": ".operate-container:not(.disabled):hover .icon[data-v-9d9179a1],.operate-container:not(.disabled):hover .icon-name[data-v-9d9179a1]",
+        "declarations": "color:var(--devui-text, #252b3a)"
+      },
+      {
+        "selector": ".operate-container .icon-name[data-v-9d9179a1]",
+        "declarations": "position:relative;color:var(--devui-aide-text, #8a8e99);font-size:var(--devui-font-size, 12px);margin:0 0 0 8px;top:-2px;flex-shrink:0"
+      }
+    ],
+    "source": "extensions/huaweicloud.codearts-snap/dist/assets/CreateAgentDialog-DUG7zeBV.css",
+    "captured": false,
+    "calibrated": false
+  },
+  {
+    "name": "历史搜索命中",
+    "group": "数据展示",
+    "note": "在历史标题内加粗并着色命中词，同时保留周围文字。",
+    "html": "<div class=\"stack\"><div>更新<span class=\"highlight-keyword\">设计变量</span>的命名</div><div>比较两套<span class=\"highlight-keyword\">设计变量</span></div></div>",
+    "css": ".highlight-keyword { font-weight:700;color:var(--devui-brand) }",
+    "rules": [
+      {
+        "selector": ".highlight-keyword[data-v-275c4a81]",
+        "declarations": "font-weight:700;color:var(--devui-brand)"
+      }
+    ],
+    "source": "extensions/huaweicloud.codearts-snap/dist/assets/HistoryListView-DiW6OrPf.css",
+    "captured": false,
+    "calibrated": false
+  },
+  {
+    "name": "对话操作栏",
+    "group": "Agent 对话",
+    "note": "底部操作区以细线分隔。可用操作响应悬停，禁用项保持弱化。",
+    "html": "<div class=\"bottom-operate-container\"><div class=\"all-container\"><span class=\"operation-container\">导出对话</span><span class=\"operation-container disabled\">删除记录</span></div></div>",
+    "css": ".bottom-operate-container { width:calc(100% + 32px);height:78px;padding:16px 18px;margin-left:-16px;margin-right:-16px;position:relative;left:0;bottom:0;border-top:1px solid rgba(255,255,255,.1) }\n.all-container { width:100%;display:flex;flex-direction:row;align-items:center;justify-content:space-between }\n.operation-container { cursor:pointer;color:var(--devui-aide-text) }\n.operation-container:hover { color:var(--devui-text) }\n.operation-container.disabled { color:var(--devui-placeholder);cursor:not-allowed }\n.disabled { cursor:not-allowed;color:var(--devui-disabled-text)!important }",
+    "rules": [
+      {
+        "selector": ".bottom-operate-container[data-v-3ed1f22d]",
+        "declarations": "width:calc(100% + 32px);height:78px;padding:16px 18px;margin-left:-16px;margin-right:-16px;position:relative;left:0;bottom:0;border-top:1px solid rgba(255,255,255,.1)"
+      },
+      {
+        "selector": ".all-container[data-v-3ed1f22d]",
+        "declarations": "width:100%;display:flex;flex-direction:row;align-items:center;justify-content:space-between"
+      },
+      {
+        "selector": ".operation-container[data-v-3ed1f22d]",
+        "declarations": "cursor:pointer;color:var(--devui-aide-text)"
+      },
+      {
+        "selector": ".operation-container[data-v-3ed1f22d]:hover",
+        "declarations": "color:var(--devui-text)"
+      },
+      {
+        "selector": ".operation-container.disabled[data-v-3ed1f22d]",
+        "declarations": "color:var(--devui-placeholder);cursor:not-allowed"
+      },
+      {
+        "selector": ".disabled[data-v-5a6c4809]",
+        "declarations": "cursor:not-allowed;color:var(--devui-disabled-text)!important"
+      }
+    ],
+    "source": "extensions/huaweicloud.codearts-snap/dist/assets/SnapChat-DqA1clga.css",
+    "captured": false,
+    "calibrated": false
+  },
+  {
+    "name": "文件树",
+    "group": "导航与选择",
+    "note": "展开目录可查看子文件。行内缩进、折叠箭头和文件名沿同一基线排列。",
+    "html": "<details open><summary><span class=\"monaco-tl-twistie\">⌄</span>src</summary><div style=\"padding-left:22px\"><div class=\"monaco-tl-row\"><span class=\"monaco-tl-contents\">app.ts</span></div><div class=\"monaco-tl-row\"><span class=\"monaco-tl-contents\">tokens.css</span></div></div></details>",
+    "css": ".monaco-tl-row { display: flex;\n  height: 100%;\n  align-items: center;\n  position: relative; }\n.monaco-tl-twistie { height: 100%; }\n.monaco-tl-twistie { font-size: 10px;\n  text-align: right;\n  padding-right: 6px;\n  flex-shrink: 0;\n  width: 16px;\n  display: flex !important;\n  align-items: center;\n  justify-content: center;\n  transform: translateX(3px); }\n.monaco-tl-contents { flex: 1;\n  overflow: hidden; }\n.monaco-tl-twistie::before { border-radius: 20px; }",
+    "rules": [
+      {
+        "selector": ".monaco-tl-row",
+        "declarations": "display: flex;\n  height: 100%;\n  align-items: center;\n  position: relative;"
+      },
+      {
+        "selector": ".monaco-tl-twistie,\n.monaco-tl-contents",
+        "declarations": "height: 100%;"
+      },
+      {
+        "selector": ".monaco-tl-twistie",
+        "declarations": "font-size: 10px;\n  text-align: right;\n  padding-right: 6px;\n  flex-shrink: 0;\n  width: 16px;\n  display: flex !important;\n  align-items: center;\n  justify-content: center;\n  transform: translateX(3px);"
+      },
+      {
+        "selector": ".monaco-tl-contents",
+        "declarations": "flex: 1;\n  overflow: hidden;"
+      },
+      {
+        "selector": ".monaco-tl-twistie::before",
+        "declarations": "border-radius: 20px;"
+      }
+    ],
+    "source": "out/vs/workbench/workbench.desktop.main.css",
+    "runtimeCSS": ".monaco-tl-row{line-height:22px}",
+    "captured": false,
+    "calibrated": true
+  },
+  {
+    "name": "编辑器页签",
+    "group": "编辑器",
+    "note": "同一编辑器组横向排列多个文件。点击页签可切换当前文件标记。",
+    "html": "<div class=\"monaco-workbench\"><div class=\"part editor\"><div class=\"content\"><div class=\"editor-group-container\"><div class=\"title\"><div class=\"tabs-container\" data-switch=\"active\" style=\"display:flex\"><button class=\"tab active\" style=\"color:inherit\">app.ts</button><button class=\"tab\" style=\"color:inherit\">tokens.css</button></div></div></div></div></div></div>",
+    "css": ".monaco-workbench .part.editor > .content .editor-group-container { height: 100%; }\n.monaco-workbench .part.editor > .content .editor-group-container > .title { position: relative;\n  box-sizing: border-box;\n  overflow: hidden; }\n.monaco-workbench .part.editor > .content .editor-group-container > .title .tabs-container { display: flex;\n  height: var(--editor-group-tab-inline-height);\n  scrollbar-width: none;\n  margin: 4px; }\n.monaco-workbench .part.editor > .content .editor-group-container > .title .tabs-container::-webkit-scrollbar { display: none; }\n.monaco-workbench .part.editor > .content .editor-group-container > .title .tabs-container > .tab { position: relative;\n  display: flex;\n  white-space: nowrap;\n  cursor: pointer;\n  height: 32px;\n  box-sizing: border-box;\n  padding-left: 10px;\n  outline-offset: -2px; }\n.monaco-workbench .part.editor > .content .editor-group-container > .title .tabs-container > .tab { background-color: var(--vscode-tab-unfocusedInactiveBackground);\n  margin: 0px 2px; }\n.monaco-workbench .part.editor > .content .editor-group-container.active > .title .tabs-container > .tab { background-color: var(--vscode-tab-inactiveBackground);\n  margin: 0px 2px; }\n.monaco-workbench .part.editor > .content .editor-group-container > .title .tabs-container > .tab.active { background-color: var(--vscode-tab-unfocusedActiveBackground); }\n.monaco-workbench .part.editor > .content .editor-group-container.active > .title .tabs-container > .tab.active { background: color-mix(in srgb, var(--vscode-tabsItem-checked-background) 20%, transparent);\n  backdrop-filter: blur(14px) saturate(185%);\n  overflow: hidden; }\n.monaco-workbench .part.editor > .content .editor-group-container.active > .title .tabs-container > .tab.active::before { content: \"\";\n  position: absolute;\n  inset: 0;\n  padding: 0.5px;\n  background:\n    linear-gradient(\n      270deg,\n      rgba(255, 255, 255, 0.3) 0%,\n      rgba(255, 255, 255, 0.05) 50%,\n      rgba(255, 255, 255, 0.7) 100%);\n  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);\n  -webkit-mask-composite: xor;\n  mask-composite: exclude;\n  pointer-events: none;\n  border-radius: 8px;\n  filter: blur(1px); }\n.monaco-workbench .part.editor > .content .editor-group-container.active > .title .tabs-container > .tab.active::after { content: \"\";\n  position: absolute;\n  inset: 0;\n  border-radius: 8px;\n  backdrop-filter: blur(60px);\n  background:\n    linear-gradient(\n      to top,\n      color-mix(in srgb, var(--vscode-tabsItem-checked-background) 8%, transparent),\n      transparent 80%);\n  box-shadow: inset 0 -3px 6px color-mix(in srgb, var(--vscode-tabsItem-checked-background) 45%, transparent);\n  pointer-events: none; }\n.monaco-workbench .part.editor > .content .editor-group-container > .title .tabs-container > .tab { color: var(--vscode-tab-unfocusedInactiveForeground); }\n.monaco-workbench .part.editor > .content .editor-group-container.active > .title .tabs-container > .tab { color: var(--vscode-tab-inactiveForeground); }\n.monaco-workbench .part.editor > .content .editor-group-container > .title .tabs-container > .tab.active { color: var(--vscode-tab-unfocusedActiveForeground); }\n.monaco-workbench .part.editor > .content .editor-group-container.active > .title .tabs-container > .tab.active { color: var(--vscode-tab-activeForeground); }\n.monaco-workbench .part.editor > .content .editor-group-container > .title .tabs-container > .tab:not(.active) { box-shadow: none; }\n.monaco-workbench .part.editor > .content .editor-group-container > .title { cursor: pointer; }\n.monaco-workbench .part { box-sizing: border-box;\n  overflow: hidden;\n  border: none !important; }\n.monaco-workbench .part > .title { display: none; }\n.monaco-workbench .part > .title { height: 40px;\n  display: flex;\n  box-sizing: border-box;\n  overflow: hidden; }\n.monaco-workbench .part > .title { padding-left: 8px;\n  padding-right: 8px; }\n.monaco-workbench .part > .content { font-size: 13px; }\n.monaco-workbench .part.editor { border-radius: 12px;\n  border: 1px solid var(--vscode-panel-border); }\n.monaco-workbench .part.editor::before { content: \"\";\n  position: absolute;\n  top: 0;\n  left: 0;\n  border: 1px solid transparent;\n  background:\n    linear-gradient(\n      90deg,\n      rgba(255, 255, 255, 0.2) 0%,\n      rgba(255, 255, 255, 0.02) 41%,\n      rgba(255, 255, 255, 0.02) 68%,\n      rgba(255, 255, 255, 0.2) 100%);\n  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);\n  -webkit-mask-composite: xor;\n  border-image-slice: 1;\n  border-radius: 12px;\n  height: calc(100% - 10px);\n  width: calc(100% - 7px);\n  margin: 0px 2px 2px 2px;\n  pointer-events: none;\n  z-index: 10; }\nflex: 0 0 auto;\n      display: flex;\n      flex-direction: column;\n      align-items: flex-start;\n      gap: 4px;\n      padding: 10px 16px;\n      font-size: 14px;\n      border-bottom: 1px solid var(--vscode-multiDiffEditor-border);\n      background: var(--vscode-editor-background);\n      color: var(--vscode-foreground);\n      .title { font-weight: 600;\n        font-size: 14px; }\n.content { white-space: nowrap;\n    overflow: hidden;\n    text-overflow: ellipsis; }\n.monaco-workbench { font-size: 13px;\n  line-height: 1.4em;\n  position: relative;\n  inset: 0;\n  z-index: 1;\n  overflow: hidden;\n  color: var(--vscode-foreground); }\n.monaco-workbench img { border: 0; }\n.monaco-workbench label { cursor: pointer; }\n.monaco-workbench a { text-decoration: none; }\n.monaco-workbench p > a { text-decoration: var(--text-link-decoration); }\n.monaco-workbench a:active { color: inherit;\n  background-color: inherit; }\n.monaco-workbench input { color: inherit;\n  font-family: inherit;\n  font-size: 100%; }\n.monaco-workbench table { color: inherit;\n  font-size: inherit; }\n.monaco-workbench input::placeholder { color: var(--vscode-input-placeholderForeground); }\n.monaco-workbench input::-webkit-input-placeholder { color: var(--vscode-input-placeholderForeground); }\n.monaco-workbench input::-moz-placeholder { color: var(--vscode-input-placeholderForeground); }\n.monaco-workbench textarea::placeholder { color: var(--vscode-input-placeholderForeground); }\n.monaco-workbench textarea::-webkit-input-placeholder { color: var(--vscode-input-placeholderForeground); }\n.monaco-workbench textarea::-moz-placeholder { color: var(--vscode-input-placeholderForeground); }\n.monaco-workbench select { font-family: inherit;\n  appearance: none;\n  -webkit-appearance: none;\n  -moz-appearance: none;\n  border: 1px solid; }\n.monaco-workbench [tabindex=\"0\"]:focus { outline-width: 0px; }\n.monaco-workbench [tabindex=\"-1\"]:focus { outline-width: 1px;\n  outline-style: solid;\n  outline-offset: -1px;\n  outline-color: var(--vscode-focusBorder);\n  opacity: 1; }\n.monaco-workbench input[type=checkbox]:focus { outline-offset: 2px; }\n.monaco-workbench [tabindex=\"0\"]:active { outline: 0 !important; }",
+    "rules": [
+      {
+        "selector": ".monaco-workbench .part.editor > .content .editor-group-container",
+        "declarations": "height: 100%;"
+      },
+      {
+        "selector": ".monaco-workbench .part.editor > .content .editor-group-container > .title",
+        "declarations": "cursor: pointer;"
+      },
+      {
+        "selector": ".monaco-workbench .part.editor > .content .editor-group-container > .title .tabs-container",
+        "declarations": "display: flex;\n  height: var(--editor-group-tab-inline-height);\n  scrollbar-width: none;\n  margin: 4px;"
+      },
+      {
+        "selector": ".monaco-workbench .part.editor > .content .editor-group-container > .title .tabs-container::-webkit-scrollbar",
+        "declarations": "display: none;"
+      },
+      {
+        "selector": ".monaco-workbench .part.editor > .content .editor-group-container > .title .tabs-container > .tab",
+        "declarations": "color: var(--vscode-tab-unfocusedInactiveForeground);"
+      },
+      {
+        "selector": ".monaco-workbench .part.editor > .content .editor-group-container.active > .title .tabs-container > .tab",
+        "declarations": "color: var(--vscode-tab-inactiveForeground);"
+      },
+      {
+        "selector": ".monaco-workbench .part.editor > .content .editor-group-container > .title .tabs-container > .tab.active",
+        "declarations": "color: var(--vscode-tab-unfocusedActiveForeground);"
+      },
+      {
+        "selector": ".monaco-workbench .part.editor > .content .editor-group-container.active > .title .tabs-container > .tab.active",
+        "declarations": "color: var(--vscode-tab-activeForeground);"
+      },
+      {
+        "selector": ".monaco-workbench .part.editor > .content .editor-group-container.active > .title .tabs-container > .tab.active::before",
+        "declarations": "content: \"\";\n  position: absolute;\n  inset: 0;\n  padding: 0.5px;\n  background:\n    linear-gradient(\n      270deg,\n      rgba(255, 255, 255, 0.3) 0%,\n      rgba(255, 255, 255, 0.05) 50%,\n      rgba(255, 255, 255, 0.7) 100%);\n  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);\n  -webkit-mask-composite: xor;\n  mask-composite: exclude;\n  pointer-events: none;\n  border-radius: 8px;\n  filter: blur(1px);"
+      },
+      {
+        "selector": ".monaco-workbench .part.editor > .content .editor-group-container.active > .title .tabs-container > .tab.active::after",
+        "declarations": "content: \"\";\n  position: absolute;\n  inset: 0;\n  border-radius: 8px;\n  backdrop-filter: blur(60px);\n  background:\n    linear-gradient(\n      to top,\n      color-mix(in srgb, var(--vscode-tabsItem-checked-background) 8%, transparent),\n      transparent 80%);\n  box-shadow: inset 0 -3px 6px color-mix(in srgb, var(--vscode-tabsItem-checked-background) 45%, transparent);\n  pointer-events: none;"
+      },
+      {
+        "selector": ".monaco-workbench .part.editor > .content .editor-group-container > .title .tabs-container > .tab:not(.active)",
+        "declarations": "box-shadow: none;"
+      },
+      {
+        "selector": ".monaco-workbench .part",
+        "declarations": "box-sizing: border-box;\n  overflow: hidden;\n  border: none !important;"
+      },
+      {
+        "selector": ".monaco-workbench .part > .title,\n.monaco-workbench .part > .header-or-footer",
+        "declarations": "height: 40px;\n  display: flex;\n  box-sizing: border-box;\n  overflow: hidden;"
+      },
+      {
+        "selector": ".monaco-workbench .part > .title",
+        "declarations": "padding-left: 8px;\n  padding-right: 8px;"
+      },
+      {
+        "selector": ".monaco-workbench .part > .content",
+        "declarations": "font-size: 13px;"
+      },
+      {
+        "selector": ".monaco-workbench .part.editor",
+        "declarations": "border-radius: 12px;\n  border: 1px solid var(--vscode-panel-border);"
+      },
+      {
+        "selector": ".monaco-workbench .part.editor::before",
+        "declarations": "content: \"\";\n  position: absolute;\n  top: 0;\n  left: 0;\n  border: 1px solid transparent;\n  background:\n    linear-gradient(\n      90deg,\n      rgba(255, 255, 255, 0.2) 0%,\n      rgba(255, 255, 255, 0.02) 41%,\n      rgba(255, 255, 255, 0.02) 68%,\n      rgba(255, 255, 255, 0.2) 100%);\n  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);\n  -webkit-mask-composite: xor;\n  border-image-slice: 1;\n  border-radius: 12px;\n  height: calc(100% - 10px);\n  width: calc(100% - 7px);\n  margin: 0px 2px 2px 2px;\n  pointer-events: none;\n  z-index: 10;"
+      },
+      {
+        "selector": "flex: 0 0 auto;\n      display: flex;\n      flex-direction: column;\n      align-items: flex-start;\n      gap: 4px;\n      padding: 10px 16px;\n      font-size: 14px;\n      border-bottom: 1px solid var(--vscode-multiDiffEditor-border);\n      background: var(--vscode-editor-background);\n      color: var(--vscode-foreground);\n      .title",
+        "declarations": "font-weight: 600;\n        font-size: 14px;"
+      },
+      {
+        "selector": ".content",
+        "declarations": "white-space: nowrap;\n    overflow: hidden;\n    text-overflow: ellipsis;"
+      },
+      {
+        "selector": ".monaco-workbench",
+        "declarations": "font-size: 13px;\n  line-height: 1.4em;\n  position: relative;\n  inset: 0;\n  z-index: 1;\n  overflow: hidden;\n  color: var(--vscode-foreground);"
+      },
+      {
+        "selector": ".monaco-workbench img",
+        "declarations": "border: 0;"
+      },
+      {
+        "selector": ".monaco-workbench label",
+        "declarations": "cursor: pointer;"
+      },
+      {
+        "selector": ".monaco-workbench a",
+        "declarations": "text-decoration: none;"
+      },
+      {
+        "selector": ".monaco-workbench p > a",
+        "declarations": "text-decoration: var(--text-link-decoration);"
+      },
+      {
+        "selector": ".monaco-workbench a:active",
+        "declarations": "color: inherit;\n  background-color: inherit;"
+      },
+      {
+        "selector": ".monaco-workbench input",
+        "declarations": "color: inherit;\n  font-family: inherit;\n  font-size: 100%;"
+      },
+      {
+        "selector": ".monaco-workbench table",
+        "declarations": "color: inherit;\n  font-size: inherit;"
+      },
+      {
+        "selector": ".monaco-workbench input::placeholder",
+        "declarations": "color: var(--vscode-input-placeholderForeground);"
+      },
+      {
+        "selector": ".monaco-workbench input::-webkit-input-placeholder",
+        "declarations": "color: var(--vscode-input-placeholderForeground);"
+      },
+      {
+        "selector": ".monaco-workbench input::-moz-placeholder",
+        "declarations": "color: var(--vscode-input-placeholderForeground);"
+      },
+      {
+        "selector": ".monaco-workbench textarea::placeholder",
+        "declarations": "color: var(--vscode-input-placeholderForeground);"
+      },
+      {
+        "selector": ".monaco-workbench textarea::-webkit-input-placeholder",
+        "declarations": "color: var(--vscode-input-placeholderForeground);"
+      },
+      {
+        "selector": ".monaco-workbench textarea::-moz-placeholder",
+        "declarations": "color: var(--vscode-input-placeholderForeground);"
+      },
+      {
+        "selector": ".monaco-workbench select",
+        "declarations": "font-family: inherit;\n  appearance: none;\n  -webkit-appearance: none;\n  -moz-appearance: none;\n  border: 1px solid;"
+      },
+      {
+        "selector": ".monaco-workbench [tabindex=\"0\"]:focus",
+        "declarations": "outline-width: 0px;"
+      },
+      {
+        "selector": ".monaco-workbench [tabindex=\"-1\"]:focus,\n.monaco-workbench .synthetic-focus,\n.monaco-workbench select:focus,\n.monaco-workbench input[type=button]:focus,\n.monaco-workbench input[type=text]:focus,\n.monaco-workbench button:focus,\n.monaco-workbench textarea:focus,\n.monaco-workbench input[type=search]:focus,\n.monaco-workbench input[type=checkbox]:focus",
+        "declarations": "outline-width: 1px;\n  outline-style: solid;\n  outline-offset: -1px;\n  outline-color: var(--vscode-focusBorder);\n  opacity: 1;"
+      },
+      {
+        "selector": ".monaco-workbench input[type=checkbox]:focus",
+        "declarations": "outline-offset: 2px;"
+      },
+      {
+        "selector": ".monaco-workbench [tabindex=\"0\"]:active,\n.monaco-workbench [tabindex=\"-1\"]:active,\n.monaco-workbench select:active,\n.monaco-workbench input[type=button]:active,\n.monaco-workbench input[type=checkbox]:active",
+        "declarations": "outline: 0 !important;"
+      }
+    ],
+    "source": "out/vs/workbench/workbench.desktop.main.css",
+    "runtimeCSS": ".monaco-workbench .tabs-container button.tab{border:0;padding:0 0 0 10px;border-radius:8px;background:transparent}.monaco-workbench .tabs-container button.tab.active{background:color-mix(in srgb,var(--vscode-tabsItem-checked-background) 20%,transparent)!important;color:var(--vscode-welcome-primary-foreground)!important}:host([theme=dark]) .monaco-workbench .tabs-container button.tab.active{color:white!important}",
+    "captured": false,
+    "calibrated": true
+  },
+  {
+    "name": "编辑器查找框",
+    "group": "编辑器",
+    "note": "编辑区内的查找输入支持键入关键字，视觉层级独立于代码内容。",
+    "html": "<div class=\"monaco-editor\"><div class=\"find-widget\" style=\"position:static;transform:none;visibility:visible;max-width:100%;height:auto\"><div class=\"monaco-findInput\"><div class=\"monaco-inputbox\" style=\"width:100%;background:var(--vscode-input-background)\"><div class=\"ibwrapper\"><input class=\"input\" aria-label=\"查找代码\" placeholder=\"查找\" style=\"width:100%;color:var(--vscode-input-foreground)\"></div></div></div></div></div>",
+    "css": ".monaco-editor { position: relative;\n  overflow: visible;\n  -webkit-text-size-adjust: 100%;\n  color: var(--vscode-editor-foreground);\n  background-color: var(--vscode-editor-background);\n  overflow-wrap: initial; }\n.monaco-editor .find-widget { position: absolute;\n  z-index: 35;\n  height: 33px;\n  overflow: hidden;\n  line-height: 19px;\n  transition: transform 200ms linear;\n  padding: 0 4px 0 9px;\n  box-sizing: border-box;\n  transform: translateY(calc(-100% - 10px));\n  box-shadow: 0 0 8px 2px var(--vscode-widget-shadow);\n  color: var(--vscode-editorWidget-foreground);\n  border-left: 1px solid var(--vscode-widget-border);\n  border-right: 1px solid var(--vscode-widget-border);\n  border-bottom: 1px solid var(--vscode-widget-border);\n  border-bottom-left-radius: 4px;\n  border-bottom-right-radius: 4px;\n  background-color: var(--vscode-editorWidget-background); }\n.monaco-editor .find-widget textarea { margin: 0px; }\n.monaco-editor .find-widget .monaco-inputbox .input { background-color: transparent;\n  min-height: 0; }\n.monaco-editor .find-widget .monaco-findInput .input { font-size: 13px; }\n.monaco-editor .find-widget .monaco-findInput { vertical-align: middle;\n  display: flex;\n  flex: 1; }\n.monaco-inputbox { position: relative;\n  display: block;\n  padding: 0;\n  box-sizing: border-box;\n  border-radius: 4px;\n  font-size: inherit; }\n.monaco-inputbox > .ibwrapper > .input { padding: 4px 6px; }\n.monaco-inputbox > .ibwrapper { position: relative;\n  width: 100%; }\n.monaco-inputbox > .ibwrapper > .input { display: inline-block;\n  box-sizing: border-box;\n  width: 100%;\n  height: 100%;\n  line-height: inherit;\n  border: none;\n  font-family: inherit;\n  font-size: inherit;\n  resize: none;\n  color: inherit; }\n.monaco-inputbox > .ibwrapper > input { text-overflow: ellipsis; }\n.monaco-inputbox > .ibwrapper > textarea.input { display: block;\n  scrollbar-width: none;\n  outline: none; }\n.monaco-inputbox > .ibwrapper > textarea.input::-webkit-scrollbar { display: none; }\n.monaco-findInput { position: relative; }\n.monaco-findInput .monaco-inputbox { font-size: 13px;\n  width: 100%; }",
+    "rules": [
+      {
+        "selector": ".monaco-editor",
+        "declarations": "position: relative;\n  overflow: visible;\n  -webkit-text-size-adjust: 100%;\n  color: var(--vscode-editor-foreground);\n  background-color: var(--vscode-editor-background);\n  overflow-wrap: initial;"
+      },
+      {
+        "selector": ".monaco-editor .find-widget",
+        "declarations": "position: absolute;\n  z-index: 35;\n  height: 33px;\n  overflow: hidden;\n  line-height: 19px;\n  transition: transform 200ms linear;\n  padding: 0 4px 0 9px;\n  box-sizing: border-box;\n  transform: translateY(calc(-100% - 10px));\n  box-shadow: 0 0 8px 2px var(--vscode-widget-shadow);\n  color: var(--vscode-editorWidget-foreground);\n  border-left: 1px solid var(--vscode-widget-border);\n  border-right: 1px solid var(--vscode-widget-border);\n  border-bottom: 1px solid var(--vscode-widget-border);\n  border-bottom-left-radius: 4px;\n  border-bottom-right-radius: 4px;\n  background-color: var(--vscode-editorWidget-background);"
+      },
+      {
+        "selector": ".monaco-editor .find-widget textarea",
+        "declarations": "margin: 0px;"
+      },
+      {
+        "selector": ".monaco-editor .find-widget .monaco-inputbox .input",
+        "declarations": "background-color: transparent;\n  min-height: 0;"
+      },
+      {
+        "selector": ".monaco-editor .find-widget .monaco-findInput .input",
+        "declarations": "font-size: 13px;"
+      },
+      {
+        "selector": ".monaco-editor .find-widget .monaco-findInput",
+        "declarations": "vertical-align: middle;\n  display: flex;\n  flex: 1;"
+      },
+      {
+        "selector": ".monaco-inputbox",
+        "declarations": "position: relative;\n  display: block;\n  padding: 0;\n  box-sizing: border-box;\n  border-radius: 4px;\n  font-size: inherit;"
+      },
+      {
+        "selector": ".monaco-inputbox > .ibwrapper > .input,\n.monaco-inputbox > .ibwrapper > .mirror",
+        "declarations": "padding: 4px 6px;"
+      },
+      {
+        "selector": ".monaco-inputbox > .ibwrapper",
+        "declarations": "position: relative;\n  width: 100%;"
+      },
+      {
+        "selector": ".monaco-inputbox > .ibwrapper > .input",
+        "declarations": "display: inline-block;\n  box-sizing: border-box;\n  width: 100%;\n  height: 100%;\n  line-height: inherit;\n  border: none;\n  font-family: inherit;\n  font-size: inherit;\n  resize: none;\n  color: inherit;"
+      },
+      {
+        "selector": ".monaco-inputbox > .ibwrapper > input",
+        "declarations": "text-overflow: ellipsis;"
+      },
+      {
+        "selector": ".monaco-inputbox > .ibwrapper > textarea.input",
+        "declarations": "display: block;\n  scrollbar-width: none;\n  outline: none;"
+      },
+      {
+        "selector": ".monaco-inputbox > .ibwrapper > textarea.input::-webkit-scrollbar",
+        "declarations": "display: none;"
+      },
+      {
+        "selector": ".monaco-findInput",
+        "declarations": "position: relative;"
+      },
+      {
+        "selector": ".monaco-findInput .monaco-inputbox",
+        "declarations": "font-size: 13px;\n  width: 100%;"
+      }
+    ],
+    "source": "out/vs/workbench/workbench.desktop.main.css",
+    "captured": false,
+    "calibrated": false
+  },
+  {
+    "name": "工作台工具栏",
+    "group": "基础控件",
+    "note": "动作项按工具栏顺序横向排列，更多操作沿用相同的点击目标。",
+    "html": "<div class=\"monaco-toolbar\"><div class=\"monaco-action-bar\"><ul class=\"actions-container\"><li class=\"action-item\"><button class=\"action-label\" aria-label=\"新建\">＋</button></li><li class=\"action-item\"><button class=\"action-label\" aria-label=\"刷新\">↻</button></li><li class=\"action-item\"><button class=\"action-label toolbar-toggle-more\" aria-label=\"更多\">···</button></li></ul></div></div>",
+    "css": ".monaco-action-bar { white-space: nowrap;\n  height: 100%; }\n.monaco-action-bar .actions-container { display: flex;\n  margin: 0 auto;\n  padding: 0;\n  height: 100%;\n  width: 100%;\n  align-items: center; }\n.monaco-action-bar .action-item { display: block;\n  align-items: center;\n  justify-content: center;\n  cursor: pointer;\n  position: relative; }\n.monaco-action-bar .action-label { display: flex;\n  font-size: 11px;\n  padding: 3px;\n  border-radius: 5px; }\n.action-label { background: var(--vscode-editorActionList-background); }\n.monaco-toolbar { height: 100%; }\n.monaco-toolbar .toolbar-toggle-more { display: inline-block;\n  padding: 0; }\n.monaco-action-bar > .actions-container > .action-item { flex-shrink: 1;\n    min-width: var(--vscode-toolbar-action-min-width, 20px); }\n.monaco-action-bar > .actions-container > .action-item { flex-shrink: 0; }\n.action-label { color: var(--vscode-editorGutter-itemGlyphForeground);\n                padding: 1px 2px; }\npadding: 2px 4px;\n  color: var(--vscode-foreground);\n  background-color: var(--vscode-editorWidget-background);\n  border-radius: 6px;\n  border: 1px solid var(--vscode-contrastBorder);\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  gap: 4px;\n  z-index: 10;\n  box-shadow: 0 2px 8px var(--vscode-widget-shadow);\n  overflow: hidden;\n  .actions-container { gap: 4px; }\n.action-item > .action-label { padding: 4px 6px;\n    font-size: 11px;\n    line-height: 14px;\n    border-radius: 4px; }\n.action-label { font-size: 13px;\n          padding: 7px 8px 6.5px 8px;\n          opacity: 0.9;\n          border-radius: 0;\n          color: var(--vscode-foreground);\n          overflow: hidden;\n          text-overflow: ellipsis;\n          background: none !important;\n          color: var(--vscode-panelTitle-inactiveForeground); }\n.action-label:hover { color: var(--vscode-panelTitle-activeForeground);\n          border-bottom: 1px solid var(--vscode-panelTitle-activeBorder);\n          outline: 1px solid var(--vscode-contrastActiveBorder, transparent);\n          outline-offset: -1px; }\n.action-label:focus { border-bottom: 1px solid var(--vscode-focusBorder);\n          outline: 1px solid transparent;\n          outline-offset: -1px; }\n> .action-label { color: var(--vscode-button-separator);\n    opacity: 1; }\n> .action-label { color: var(--vscode-button-separator);\n    opacity: 1; }\n.action-label { margin: 4px 2px 0;\n      padding: 3px 3px; }\n.monaco-toolbar { opacity: 0;\n      height: fit-content;\n      width: fit-content;\n      user-select: none;\n      position: absolute;\n      top: 4px;\n      margin-left: 25px;\n      background: var(--vscode-sideBar-background); }\n.monaco-toolbar .action-label { border: 1px solid var(--vscode-chat-requestBorder, var(--vscode-input-background));\n      padding: 1px 5px;\n      background-color: var(--vscode-sideBar-background); }\n.monaco-toolbar { background-color: var(--vscode-editor-background); }\ndisplay: flex;\n  height: 18px;\n  .actions-container { gap: 3px; }\nposition: relative;\n    height: 16px;\n    .monaco-toolbar { position: relative;\n      right: 0;\n      top: 0;\n      display: none; }\n.monaco-toolbar { display: block; }\nposition: relative;\n      .monaco-toolbar { position: absolute;\n        right: 0;\n        top: 0;\n        display: none; }\nwidth: 22px;\n    .monaco-toolbar { display: block; }\n.monaco-action-bar { display: none;\n    flex-shrink: 0;\n    margin-right: 0.8em; }\n.monaco-action-bar { display: initial; }\n.action-label { white-space: nowrap;\n    text-overflow: ellipsis;\n    overflow: hidden;\n    margin: 0 3px; }",
+    "rules": [
+      {
+        "selector": ".monaco-action-bar",
+        "declarations": "display: initial;"
+      },
+      {
+        "selector": ".monaco-action-bar .actions-container",
+        "declarations": "display: flex;\n  margin: 0 auto;\n  padding: 0;\n  height: 100%;\n  width: 100%;\n  align-items: center;"
+      },
+      {
+        "selector": ".monaco-action-bar .action-item",
+        "declarations": "display: block;\n  align-items: center;\n  justify-content: center;\n  cursor: pointer;\n  position: relative;"
+      },
+      {
+        "selector": ".monaco-action-bar .action-label,\n.monaco-action-bar .action-item .keybinding",
+        "declarations": "display: flex;\n  font-size: 11px;\n  padding: 3px;\n  border-radius: 5px;"
+      },
+      {
+        "selector": ".action-label",
+        "declarations": "margin: 4px 2px 0;\n      padding: 3px 3px;"
+      },
+      {
+        "selector": ".monaco-toolbar",
+        "declarations": "display: block;"
+      },
+      {
+        "selector": ".monaco-toolbar .toolbar-toggle-more",
+        "declarations": "display: inline-block;\n  padding: 0;"
+      },
+      {
+        "selector": ".monaco-action-bar > .actions-container > .action-item",
+        "declarations": "flex-shrink: 0;"
+      },
+      {
+        "selector": "padding: 2px 4px;\n  color: var(--vscode-foreground);\n  background-color: var(--vscode-editorWidget-background);\n  border-radius: 6px;\n  border: 1px solid var(--vscode-contrastBorder);\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  gap: 4px;\n  z-index: 10;\n  box-shadow: 0 2px 8px var(--vscode-widget-shadow);\n  overflow: hidden;\n  .actions-container",
+        "declarations": "gap: 4px;"
+      },
+      {
+        "selector": ".action-item > .action-label",
+        "declarations": "padding: 4px 6px;\n    font-size: 11px;\n    line-height: 14px;\n    border-radius: 4px;"
+      },
+      {
+        "selector": ".action-label:hover",
+        "declarations": "color: var(--vscode-panelTitle-activeForeground);\n          border-bottom: 1px solid var(--vscode-panelTitle-activeBorder);\n          outline: 1px solid var(--vscode-contrastActiveBorder, transparent);\n          outline-offset: -1px;"
+      },
+      {
+        "selector": ".action-label:focus",
+        "declarations": "border-bottom: 1px solid var(--vscode-focusBorder);\n          outline: 1px solid transparent;\n          outline-offset: -1px;"
+      },
+      {
+        "selector": "> .action-label.codicon::before,\n  > .action-label.codicon,\n  > .action-label,\n  > .action-label:hover",
+        "declarations": "color: var(--vscode-button-separator);\n    opacity: 1;"
+      },
+      {
+        "selector": ".monaco-toolbar .action-label",
+        "declarations": "border: 1px solid var(--vscode-chat-requestBorder, var(--vscode-input-background));\n      padding: 1px 5px;\n      background-color: var(--vscode-sideBar-background);"
+      },
+      {
+        "selector": ".checkpoint-label-text,\n  .monaco-toolbar",
+        "declarations": "background-color: var(--vscode-editor-background);"
+      },
+      {
+        "selector": "display: flex;\n  height: 18px;\n  .actions-container",
+        "declarations": "gap: 3px;"
+      },
+      {
+        "selector": "position: relative;\n    height: 16px;\n    .monaco-toolbar",
+        "declarations": "position: relative;\n      right: 0;\n      top: 0;\n      display: none;"
+      },
+      {
+        "selector": "position: relative;\n      .monaco-toolbar",
+        "declarations": "position: absolute;\n        right: 0;\n        top: 0;\n        display: none;"
+      },
+      {
+        "selector": "width: 22px;\n    .monaco-toolbar",
+        "declarations": "display: block;"
+      },
+      {
+        "selector": ".stat,\n  .action-label",
+        "declarations": "white-space: nowrap;\n    text-overflow: ellipsis;\n    overflow: hidden;\n    margin: 0 3px;"
+      }
+    ],
+    "source": "out/vs/workbench/workbench.desktop.main.css",
+    "captured": false,
+    "calibrated": false
+  },
+  {
+    "name": "状态栏",
+    "group": "数据展示",
+    "note": "底部状态栏将分支与编辑器信息安排在左右区域。",
+    "html": "<div class=\"monaco-workbench\"><div class=\"part statusbar\" style=\"background:var(--vscode-statusBar-background);color:var(--vscode-statusBar-foreground);justify-content:space-between\"><div class=\"left-items\"><span class=\"statusbar-item\">⑂ main</span></div><div class=\"right-items\"><span class=\"statusbar-item\">Ln 8, Col 12　 UTF-8</span></div></div></div>",
+    "css": ".monaco-workbench .part { box-sizing: border-box;\n  overflow: hidden;\n  border: none !important; }\n.monaco-workbench .part.statusbar { box-sizing: border-box;\n  cursor: default;\n  width: 100%;\n  height: 26px;\n  font-size: 12px;\n  display: flex;\n  overflow: hidden; }\n.monaco-workbench .part.statusbar > .left-items { display: flex; }\n.monaco-workbench .part.statusbar > .right-items { flex-wrap: wrap;\n  flex-direction: row-reverse; }\n.monaco-workbench .part.statusbar > .left-items { flex-grow: 1; }\n.monaco-workbench { font-size: 13px;\n  line-height: 1.4em;\n  position: relative;\n  inset: 0;\n  z-index: 1;\n  overflow: hidden;\n  color: var(--vscode-foreground); }\n.monaco-workbench img { border: 0; }\n.monaco-workbench label { cursor: pointer; }\n.monaco-workbench a { text-decoration: none; }\n.monaco-workbench p > a { text-decoration: var(--text-link-decoration); }\n.monaco-workbench a:active { color: inherit;\n  background-color: inherit; }\n.monaco-workbench input { color: inherit;\n  font-family: inherit;\n  font-size: 100%; }\n.monaco-workbench table { color: inherit;\n  font-size: inherit; }\n.monaco-workbench input::placeholder { color: var(--vscode-input-placeholderForeground); }\n.monaco-workbench input::-webkit-input-placeholder { color: var(--vscode-input-placeholderForeground); }\n.monaco-workbench input::-moz-placeholder { color: var(--vscode-input-placeholderForeground); }\n.monaco-workbench textarea::placeholder { color: var(--vscode-input-placeholderForeground); }\n.monaco-workbench textarea::-webkit-input-placeholder { color: var(--vscode-input-placeholderForeground); }\n.monaco-workbench textarea::-moz-placeholder { color: var(--vscode-input-placeholderForeground); }\n.monaco-workbench select { font-family: inherit;\n  appearance: none;\n  -webkit-appearance: none;\n  -moz-appearance: none;\n  border: 1px solid; }\n.monaco-workbench [tabindex=\"0\"]:focus { outline-width: 0px; }\n.monaco-workbench [tabindex=\"-1\"]:focus { outline-width: 1px;\n  outline-style: solid;\n  outline-offset: -1px;\n  outline-color: var(--vscode-focusBorder);\n  opacity: 1; }\n.monaco-workbench input[type=checkbox]:focus { outline-offset: 2px; }\n.monaco-workbench [tabindex=\"0\"]:active { outline: 0 !important; }",
+    "rules": [
+      {
+        "selector": ".monaco-workbench .part",
+        "declarations": "box-sizing: border-box;\n  overflow: hidden;\n  border: none !important;"
+      },
+      {
+        "selector": ".monaco-workbench .part.statusbar",
+        "declarations": "box-sizing: border-box;\n  cursor: default;\n  width: 100%;\n  height: 26px;\n  font-size: 12px;\n  display: flex;\n  overflow: hidden;"
+      },
+      {
+        "selector": ".monaco-workbench .part.statusbar > .left-items,\n.monaco-workbench .part.statusbar > .right-items",
+        "declarations": "display: flex;"
+      },
+      {
+        "selector": ".monaco-workbench .part.statusbar > .right-items",
+        "declarations": "flex-wrap: wrap;\n  flex-direction: row-reverse;"
+      },
+      {
+        "selector": ".monaco-workbench .part.statusbar > .left-items",
+        "declarations": "flex-grow: 1;"
+      },
+      {
+        "selector": ".monaco-workbench",
+        "declarations": "font-size: 13px;\n  line-height: 1.4em;\n  position: relative;\n  inset: 0;\n  z-index: 1;\n  overflow: hidden;\n  color: var(--vscode-foreground);"
+      },
+      {
+        "selector": ".monaco-workbench img",
+        "declarations": "border: 0;"
+      },
+      {
+        "selector": ".monaco-workbench label",
+        "declarations": "cursor: pointer;"
+      },
+      {
+        "selector": ".monaco-workbench a",
+        "declarations": "text-decoration: none;"
+      },
+      {
+        "selector": ".monaco-workbench p > a",
+        "declarations": "text-decoration: var(--text-link-decoration);"
+      },
+      {
+        "selector": ".monaco-workbench a:active",
+        "declarations": "color: inherit;\n  background-color: inherit;"
+      },
+      {
+        "selector": ".monaco-workbench input",
+        "declarations": "color: inherit;\n  font-family: inherit;\n  font-size: 100%;"
+      },
+      {
+        "selector": ".monaco-workbench table",
+        "declarations": "color: inherit;\n  font-size: inherit;"
+      },
+      {
+        "selector": ".monaco-workbench input::placeholder",
+        "declarations": "color: var(--vscode-input-placeholderForeground);"
+      },
+      {
+        "selector": ".monaco-workbench input::-webkit-input-placeholder",
+        "declarations": "color: var(--vscode-input-placeholderForeground);"
+      },
+      {
+        "selector": ".monaco-workbench input::-moz-placeholder",
+        "declarations": "color: var(--vscode-input-placeholderForeground);"
+      },
+      {
+        "selector": ".monaco-workbench textarea::placeholder",
+        "declarations": "color: var(--vscode-input-placeholderForeground);"
+      },
+      {
+        "selector": ".monaco-workbench textarea::-webkit-input-placeholder",
+        "declarations": "color: var(--vscode-input-placeholderForeground);"
+      },
+      {
+        "selector": ".monaco-workbench textarea::-moz-placeholder",
+        "declarations": "color: var(--vscode-input-placeholderForeground);"
+      },
+      {
+        "selector": ".monaco-workbench select",
+        "declarations": "font-family: inherit;\n  appearance: none;\n  -webkit-appearance: none;\n  -moz-appearance: none;\n  border: 1px solid;"
+      },
+      {
+        "selector": ".monaco-workbench [tabindex=\"0\"]:focus",
+        "declarations": "outline-width: 0px;"
+      },
+      {
+        "selector": ".monaco-workbench [tabindex=\"-1\"]:focus,\n.monaco-workbench .synthetic-focus,\n.monaco-workbench select:focus,\n.monaco-workbench input[type=button]:focus,\n.monaco-workbench input[type=text]:focus,\n.monaco-workbench button:focus,\n.monaco-workbench textarea:focus,\n.monaco-workbench input[type=search]:focus,\n.monaco-workbench input[type=checkbox]:focus",
+        "declarations": "outline-width: 1px;\n  outline-style: solid;\n  outline-offset: -1px;\n  outline-color: var(--vscode-focusBorder);\n  opacity: 1;"
+      },
+      {
+        "selector": ".monaco-workbench input[type=checkbox]:focus",
+        "declarations": "outline-offset: 2px;"
+      },
+      {
+        "selector": ".monaco-workbench [tabindex=\"0\"]:active,\n.monaco-workbench [tabindex=\"-1\"]:active,\n.monaco-workbench select:active,\n.monaco-workbench input[type=button]:active,\n.monaco-workbench input[type=checkbox]:active",
+        "declarations": "outline: 0 !important;"
+      }
+    ],
+    "source": "out/vs/workbench/workbench.desktop.main.css",
+    "captured": false,
+    "calibrated": false
+  },
+  {
+    "name": "代码行",
+    "group": "编辑器",
+    "note": "编辑器行使用等宽字体；代码颜色随工作台主题切换。",
+    "html": "<div class=\"monaco-editor\"><div class=\"view-lines\"><div class=\"view-line\" style=\"position:static;font:12px/19px Menlo,monospace;color:var(--vscode-editor-foreground)\">export const theme = {</div></div></div>",
+    "css": ".monaco-editor{\n  position: relative;\n  overflow: visible;\n  -webkit-text-size-adjust: 100%;\n  color: var(--vscode-editor-foreground);\n  background-color: var(--vscode-editor-background);\n  overflow-wrap: initial;\n}\n.monaco-editor .view-lines{\n  white-space: nowrap;\n}\n.monaco-editor .view-line{\n  box-sizing: border-box;\n  position: absolute;\n  width: 100%;\n}",
+    "rules": [
+      {
+        "selector": ".monaco-editor",
+        "declarations": "\n  position: relative;\n  overflow: visible;\n  -webkit-text-size-adjust: 100%;\n  color: var(--vscode-editor-foreground);\n  background-color: var(--vscode-editor-background);\n  overflow-wrap: initial;\n"
+      },
+      {
+        "selector": ".monaco-editor .view-lines",
+        "declarations": "\n  white-space: nowrap;\n"
+      },
+      {
+        "selector": ".monaco-editor .view-line",
+        "declarations": "\n  box-sizing: border-box;\n  position: absolute;\n  width: 100%;\n"
+      }
+    ],
+    "source": "out/vs/workbench/workbench.desktop.main.css",
+    "runtimeCSS": ".view-line{line-height:18px!important}",
+    "captured": true,
+    "calibrated": true
+  },
+  {
+    "name": "编辑器行号",
+    "group": "编辑器",
+    "note": "行号位于代码区侧边，使用等宽数字并右对齐。",
+    "html": "<div class=\"monaco-editor\"><div class=\"margin-view-overlays\"><span class=\"line-numbers\" style=\"position:static;font:12px Menlo,monospace;color:var(--vscode-editorLineNumber-foreground)\">12</span></div></div>",
+    "css": ".monaco-editor{\n  position: relative;\n  overflow: visible;\n  -webkit-text-size-adjust: 100%;\n  color: var(--vscode-editor-foreground);\n  background-color: var(--vscode-editor-background);\n  overflow-wrap: initial;\n}\n.monaco-editor .margin-view-overlays > div{\n  position: absolute;\n  width: 100%;\n}\n.monaco-editor .margin-view-overlays .line-numbers{\n  bottom: 0;\n  font-variant-numeric: tabular-nums;\n  position: absolute;\n  text-align: right;\n  display: inline-block;\n  vertical-align: middle;\n  box-sizing: border-box;\n  cursor: default;\n}\n.monaco-editor .line-numbers{\n  color: var(--vscode-editorLineNumber-foreground);\n}",
+    "rules": [
+      {
+        "selector": ".monaco-editor",
+        "declarations": "\n  position: relative;\n  overflow: visible;\n  -webkit-text-size-adjust: 100%;\n  color: var(--vscode-editor-foreground);\n  background-color: var(--vscode-editor-background);\n  overflow-wrap: initial;\n"
+      },
+      {
+        "selector": ".monaco-editor .view-overlays > div,\n.monaco-editor .margin-view-overlays > div",
+        "declarations": "\n  position: absolute;\n  width: 100%;\n"
+      },
+      {
+        "selector": ".monaco-editor .margin-view-overlays .line-numbers",
+        "declarations": "\n  bottom: 0;\n  font-variant-numeric: tabular-nums;\n  position: absolute;\n  text-align: right;\n  display: inline-block;\n  vertical-align: middle;\n  box-sizing: border-box;\n  cursor: default;\n"
+      },
+      {
+        "selector": ".monaco-editor .line-numbers",
+        "declarations": "\n  color: var(--vscode-editorLineNumber-foreground);\n"
+      }
+    ],
+    "source": "out/vs/workbench/workbench.desktop.main.css",
+    "runtimeCSS": ".line-numbers{color:var(--vscode-editorLineNumber-activeForeground)!important}.line-numbers{line-height:18px!important}",
+    "captured": true,
+    "calibrated": true
+  },
+  {
+    "name": "查找匹配计数",
+    "group": "编辑器",
+    "note": "展示文件内查找命中后的位置与结果总数。",
+    "html": "<div class=\"monaco-editor\"><div class=\"find-widget\" style=\"position:static;visibility:visible;transform:none\"><span class=\"matchesCount\">第 1 项，共 1 项</span></div></div>",
+    "css": ".monaco-editor{\n  position: relative;\n  overflow: visible;\n  -webkit-text-size-adjust: 100%;\n  color: var(--vscode-editor-foreground);\n  background-color: var(--vscode-editor-background);\n  overflow-wrap: initial;\n}\n.monaco-editor .find-widget{\n  position: absolute;\n  z-index: 35;\n  height: 33px;\n  overflow: hidden;\n  line-height: 19px;\n  transition: transform 200ms linear;\n  padding: 0 4px 0 9px;\n  box-sizing: border-box;\n  transform: translateY(calc(-100% - 10px));\n  box-shadow: 0 0 8px 2px var(--vscode-widget-shadow);\n  color: var(--vscode-editorWidget-foreground);\n  border-left: 1px solid var(--vscode-widget-border);\n  border-right: 1px solid var(--vscode-widget-border);\n  border-bottom: 1px solid var(--vscode-widget-border);\n  border-bottom-left-radius: 4px;\n  border-bottom-right-radius: 4px;\n  background-color: var(--vscode-editorWidget-background);\n}\n.monaco-editor .find-widget textarea{\n  margin: 0px;\n}\n.monaco-editor .find-widget .matchesCount{\n  display: flex;\n  flex: initial;\n  margin: 0 0 0 3px;\n  padding: 2px 0 0 2px;\n  height: 25px;\n  vertical-align: middle;\n  box-sizing: border-box;\n  text-align: center;\n  line-height: 23px;\n}",
+    "rules": [
+      {
+        "selector": ".monaco-editor",
+        "declarations": "\n  position: relative;\n  overflow: visible;\n  -webkit-text-size-adjust: 100%;\n  color: var(--vscode-editor-foreground);\n  background-color: var(--vscode-editor-background);\n  overflow-wrap: initial;\n"
+      },
+      {
+        "selector": ".monaco-editor .find-widget",
+        "declarations": "\n  position: absolute;\n  z-index: 35;\n  height: 33px;\n  overflow: hidden;\n  line-height: 19px;\n  transition: transform 200ms linear;\n  padding: 0 4px 0 9px;\n  box-sizing: border-box;\n  transform: translateY(calc(-100% - 10px));\n  box-shadow: 0 0 8px 2px var(--vscode-widget-shadow);\n  color: var(--vscode-editorWidget-foreground);\n  border-left: 1px solid var(--vscode-widget-border);\n  border-right: 1px solid var(--vscode-widget-border);\n  border-bottom: 1px solid var(--vscode-widget-border);\n  border-bottom-left-radius: 4px;\n  border-bottom-right-radius: 4px;\n  background-color: var(--vscode-editorWidget-background);\n"
+      },
+      {
+        "selector": ".monaco-editor .find-widget textarea",
+        "declarations": "\n  margin: 0px;\n"
+      },
+      {
+        "selector": ".monaco-editor .find-widget .matchesCount",
+        "declarations": "\n  display: flex;\n  flex: initial;\n  margin: 0 0 0 3px;\n  padding: 2px 0 0 2px;\n  height: 25px;\n  vertical-align: middle;\n  box-sizing: border-box;\n  text-align: center;\n  line-height: 23px;\n"
+      }
+    ],
+    "source": "out/vs/workbench/workbench.desktop.main.css",
+    "runtimeCSS": ".matchesCount{font-size:12px}",
+    "captured": true,
+    "calibrated": true
+  },
+  {
+    "name": "工作区搜索",
+    "group": "导航与选择",
+    "note": "侧栏中的跨文件搜索框与编辑器内查找框分别建模。",
+    "html": "<div class=\"search-view\"><div class=\"search-widget\"><div class=\"monaco-inputbox\"><div class=\"ibwrapper\"><input class=\"input\" placeholder=\"搜索\" style=\"width:100%;background:var(--vscode-input-background);color:var(--vscode-input-foreground)\"></div></div></div></div>",
+    "css": ".monaco-inputbox{\n  position: relative;\n  display: block;\n  padding: 0;\n  box-sizing: border-box;\n  border-radius: 4px;\n  font-size: inherit;\n}\n.monaco-inputbox > .ibwrapper > .input{\n  padding: 4px 6px;\n}\n.monaco-inputbox > .ibwrapper{\n  position: relative;\n  width: 100%;\n}\n.monaco-inputbox > .ibwrapper > .input{\n  display: inline-block;\n  box-sizing: border-box;\n  width: 100%;\n  height: 100%;\n  line-height: inherit;\n  border: none;\n  font-family: inherit;\n  font-size: inherit;\n  resize: none;\n  color: inherit;\n}\n.monaco-inputbox > .ibwrapper > input{\n  text-overflow: ellipsis;\n}\n.monaco-inputbox > .ibwrapper > textarea.input{\n  display: block;\n  scrollbar-width: none;\n  outline: none;\n}\n.monaco-inputbox > .ibwrapper > textarea.input::-webkit-scrollbar{\n  display: none;\n}\n.search-view{\n  display: flex;\n  flex-direction: column;\n  height: 100%;\n}\n.search-view .search-widget .monaco-inputbox > .ibwrapper{\n  height: 100%;\n}\n.search-view .search-widget .monaco-inputbox > .ibwrapper > textarea.input{\n  padding: 3px 0px 3px 6px;\n}\n.search-view .search-widget .monaco-inputbox > .ibwrapper > textarea.input{\n  overflow: initial;\n  height: 26px;\n}\n.search-view .monaco-inputbox > .ibwrapper > textarea.input{\n  scrollbar-width: none;\n}\n.search-view .monaco-inputbox > .ibwrapper > textarea.input::-webkit-scrollbar{\n  display: none;\n}",
+    "rules": [
+      {
+        "selector": ".monaco-inputbox",
+        "declarations": "\n  position: relative;\n  display: block;\n  padding: 0;\n  box-sizing: border-box;\n  border-radius: 4px;\n  font-size: inherit;\n"
+      },
+      {
+        "selector": ".monaco-inputbox > .ibwrapper > .input,\n.monaco-inputbox > .ibwrapper > .mirror",
+        "declarations": "\n  padding: 4px 6px;\n"
+      },
+      {
+        "selector": ".monaco-inputbox > .ibwrapper",
+        "declarations": "\n  position: relative;\n  width: 100%;\n"
+      },
+      {
+        "selector": ".monaco-inputbox > .ibwrapper > .input",
+        "declarations": "\n  display: inline-block;\n  box-sizing: border-box;\n  width: 100%;\n  height: 100%;\n  line-height: inherit;\n  border: none;\n  font-family: inherit;\n  font-size: inherit;\n  resize: none;\n  color: inherit;\n"
+      },
+      {
+        "selector": ".monaco-inputbox > .ibwrapper > input",
+        "declarations": "\n  text-overflow: ellipsis;\n"
+      },
+      {
+        "selector": ".monaco-inputbox > .ibwrapper > textarea.input",
+        "declarations": "\n  display: block;\n  scrollbar-width: none;\n  outline: none;\n"
+      },
+      {
+        "selector": ".monaco-inputbox > .ibwrapper > textarea.input::-webkit-scrollbar",
+        "declarations": "\n  display: none;\n"
+      },
+      {
+        "selector": ".search-view",
+        "declarations": "\n  display: flex;\n  flex-direction: column;\n  height: 100%;\n"
+      },
+      {
+        "selector": ".search-view .search-widget .monaco-inputbox > .ibwrapper",
+        "declarations": "\n  height: 100%;\n"
+      },
+      {
+        "selector": ".search-view .search-widget .monaco-inputbox > .ibwrapper > .mirror,\n.search-view .search-widget .monaco-inputbox > .ibwrapper > textarea.input",
+        "declarations": "\n  padding: 3px 0px 3px 6px;\n"
+      },
+      {
+        "selector": ".search-view .search-widget .monaco-inputbox > .ibwrapper > textarea.input",
+        "declarations": "\n  overflow: initial;\n  height: 26px;\n"
+      },
+      {
+        "selector": ".search-view .monaco-inputbox > .ibwrapper > textarea.input",
+        "declarations": "\n  scrollbar-width: none;\n"
+      },
+      {
+        "selector": ".search-view .monaco-inputbox > .ibwrapper > textarea.input::-webkit-scrollbar",
+        "declarations": "\n  display: none;\n"
+      }
+    ],
+    "source": "out/vs/workbench/workbench.desktop.main.css",
+    "captured": true,
+    "calibrated": false
+  },
+  {
+    "name": "活动栏",
+    "group": "导航与选择",
+    "note": "工作台导航区域，示意使用文本符号占位，实际图标见截图。",
+    "html": "<div class=\"monaco-workbench\"><div class=\"part activitybar\" style=\"position:static;display:flex;width:fit-content;gap:10px;padding:8px;background:var(--vscode-activityBar-background);color:var(--vscode-activityBar-foreground)\">▤　⌕　⑂</div></div>",
+    "css": ".monaco-workbench .part{\n  box-sizing: border-box;\n  overflow: hidden;\n  border: none !important;\n}\n.monaco-workbench .part.activitybar{\n  width: 100%;\n  height: 100%;\n}\n.monaco-workbench{\n  font-size: 13px;\n  line-height: 1.4em;\n  position: relative;\n  inset: 0;\n  z-index: 1;\n  overflow: hidden;\n  color: var(--vscode-foreground);\n}\n.monaco-workbench img{\n  border: 0;\n}\n.monaco-workbench label{\n  cursor: pointer;\n}\n.monaco-workbench a{\n  text-decoration: none;\n}\n.monaco-workbench p > a{\n  text-decoration: var(--text-link-decoration);\n}\n.monaco-workbench a:active{\n  color: inherit;\n  background-color: inherit;\n}\n.monaco-workbench input{\n  color: inherit;\n  font-family: inherit;\n  font-size: 100%;\n}\n.monaco-workbench table{\n  color: inherit;\n  font-size: inherit;\n}\n.monaco-workbench input::placeholder{\n  color: var(--vscode-input-placeholderForeground);\n}\n.monaco-workbench input::-webkit-input-placeholder{\n  color: var(--vscode-input-placeholderForeground);\n}\n.monaco-workbench input::-moz-placeholder{\n  color: var(--vscode-input-placeholderForeground);\n}\n.monaco-workbench textarea::placeholder{\n  color: var(--vscode-input-placeholderForeground);\n}\n.monaco-workbench textarea::-webkit-input-placeholder{\n  color: var(--vscode-input-placeholderForeground);\n}\n.monaco-workbench textarea::-moz-placeholder{\n  color: var(--vscode-input-placeholderForeground);\n}\n.monaco-workbench select{\n  font-family: inherit;\n  appearance: none;\n  -webkit-appearance: none;\n  -moz-appearance: none;\n  border: 1px solid;\n}\n.monaco-workbench [tabindex=\"0\"]:focus{\n  outline-width: 0px;\n}\n.monaco-workbench [tabindex=\"-1\"]:focus{\n  outline-width: 1px;\n  outline-style: solid;\n  outline-offset: -1px;\n  outline-color: var(--vscode-focusBorder);\n  opacity: 1;\n}\n.monaco-workbench input[type=checkbox]:focus{\n  outline-offset: 2px;\n}\n.monaco-workbench [tabindex=\"0\"]:active{\n  outline: 0 !important;\n}",
+    "rules": [
+      {
+        "selector": ".monaco-workbench .part",
+        "declarations": "\n  box-sizing: border-box;\n  overflow: hidden;\n  border: none !important;\n"
+      },
+      {
+        "selector": ".monaco-workbench .part.activitybar,\n.monaco-workbench .part.secondaryactivitybar,\n.monaco-workbench .part.bottomactivitybar",
+        "declarations": "\n  width: 100%;\n  height: 100%;\n"
+      },
+      {
+        "selector": ".monaco-workbench",
+        "declarations": "\n  font-size: 13px;\n  line-height: 1.4em;\n  position: relative;\n  inset: 0;\n  z-index: 1;\n  overflow: hidden;\n  color: var(--vscode-foreground);\n"
+      },
+      {
+        "selector": ".monaco-workbench img",
+        "declarations": "\n  border: 0;\n"
+      },
+      {
+        "selector": ".monaco-workbench label",
+        "declarations": "\n  cursor: pointer;\n"
+      },
+      {
+        "selector": ".monaco-workbench a",
+        "declarations": "\n  text-decoration: none;\n"
+      },
+      {
+        "selector": ".monaco-workbench p > a",
+        "declarations": "\n  text-decoration: var(--text-link-decoration);\n"
+      },
+      {
+        "selector": ".monaco-workbench a:active",
+        "declarations": "\n  color: inherit;\n  background-color: inherit;\n"
+      },
+      {
+        "selector": ".monaco-workbench input",
+        "declarations": "\n  color: inherit;\n  font-family: inherit;\n  font-size: 100%;\n"
+      },
+      {
+        "selector": ".monaco-workbench table",
+        "declarations": "\n  color: inherit;\n  font-size: inherit;\n"
+      },
+      {
+        "selector": ".monaco-workbench input::placeholder",
+        "declarations": "\n  color: var(--vscode-input-placeholderForeground);\n"
+      },
+      {
+        "selector": ".monaco-workbench input::-webkit-input-placeholder",
+        "declarations": "\n  color: var(--vscode-input-placeholderForeground);\n"
+      },
+      {
+        "selector": ".monaco-workbench input::-moz-placeholder",
+        "declarations": "\n  color: var(--vscode-input-placeholderForeground);\n"
+      },
+      {
+        "selector": ".monaco-workbench textarea::placeholder",
+        "declarations": "\n  color: var(--vscode-input-placeholderForeground);\n"
+      },
+      {
+        "selector": ".monaco-workbench textarea::-webkit-input-placeholder",
+        "declarations": "\n  color: var(--vscode-input-placeholderForeground);\n"
+      },
+      {
+        "selector": ".monaco-workbench textarea::-moz-placeholder",
+        "declarations": "\n  color: var(--vscode-input-placeholderForeground);\n"
+      },
+      {
+        "selector": ".monaco-workbench select",
+        "declarations": "\n  font-family: inherit;\n  appearance: none;\n  -webkit-appearance: none;\n  -moz-appearance: none;\n  border: 1px solid;\n"
+      },
+      {
+        "selector": ".monaco-workbench [tabindex=\"0\"]:focus",
+        "declarations": "\n  outline-width: 0px;\n"
+      },
+      {
+        "selector": ".monaco-workbench [tabindex=\"-1\"]:focus,\n.monaco-workbench .synthetic-focus,\n.monaco-workbench select:focus,\n.monaco-workbench input[type=button]:focus,\n.monaco-workbench input[type=text]:focus,\n.monaco-workbench button:focus,\n.monaco-workbench textarea:focus,\n.monaco-workbench input[type=search]:focus,\n.monaco-workbench input[type=checkbox]:focus",
+        "declarations": "\n  outline-width: 1px;\n  outline-style: solid;\n  outline-offset: -1px;\n  outline-color: var(--vscode-focusBorder);\n  opacity: 1;\n"
+      },
+      {
+        "selector": ".monaco-workbench input[type=checkbox]:focus",
+        "declarations": "\n  outline-offset: 2px;\n"
+      },
+      {
+        "selector": ".monaco-workbench [tabindex=\"0\"]:active,\n.monaco-workbench [tabindex=\"-1\"]:active,\n.monaco-workbench select:active,\n.monaco-workbench input[type=button]:active,\n.monaco-workbench input[type=checkbox]:active",
+        "declarations": "\n  outline: 0 !important;\n"
+      }
+    ],
+    "source": "out/vs/workbench/workbench.desktop.main.css",
+    "runtimeCSS": ".part.activitybar{padding:0!important;color:var(--vscode-foreground)!important}",
+    "captured": true,
+    "calibrated": true
+  },
+  {
+    "name": "命令面板",
+    "group": "反馈与浮层",
+    "note": "搜索输入、过滤结果与当前高亮项共用一个浮层。",
+    "html": "<div class=\"quick-input-widget\" style=\"position:relative;left:auto;width:100%;background:var(--vscode-quickInput-background);color:var(--vscode-quickInput-foreground)\"><div class=\"quick-input-header\"><div class=\"quick-input-box\"><input aria-label=\"过滤命令\" value=\"theme\" style=\"width:100%;color:var(--vscode-input-foreground);background:var(--vscode-input-background)\"></div></div><div class=\"quick-input-list\"><div class=\"monaco-list-row focused\" style=\"position:static;padding:2px 8px;background:var(--vscode-quickInputList-focusBackground);color:var(--vscode-quickInputList-focusForeground)\">选择颜色主题</div></div></div>",
+    "css": ".monaco-list-row{\n  position: absolute;\n  box-sizing: border-box;\n  overflow: hidden;\n  width: 100%;\n}\n.quick-input-widget{\n  position: absolute;\n  width: 600px;\n  z-index: 3030;\n  left: 50%;\n  -webkit-app-region: no-drag;\n  border-radius: 8px;\n}\n.quick-input-header{\n  cursor: grab;\n  display: flex;\n  padding: 6px 6px 4px 6px;\n}\n.quick-input-box{\n  flex-grow: 1;\n}\n.quick-input-list{\n  line-height: 22px;\n}\n.quick-input-list .monaco-list-row{\n  border-radius: 3px;\n}",
+    "rules": [
+      {
+        "selector": ".monaco-list-row",
+        "declarations": "\n  position: absolute;\n  box-sizing: border-box;\n  overflow: hidden;\n  width: 100%;\n"
+      },
+      {
+        "selector": ".quick-input-widget",
+        "declarations": "\n  position: absolute;\n  width: 600px;\n  z-index: 3030;\n  left: 50%;\n  -webkit-app-region: no-drag;\n  border-radius: 8px;\n"
+      },
+      {
+        "selector": ".quick-input-header",
+        "declarations": "\n  cursor: grab;\n  display: flex;\n  padding: 6px 6px 4px 6px;\n"
+      },
+      {
+        "selector": ".quick-input-box",
+        "declarations": "\n  flex-grow: 1;\n"
+      },
+      {
+        "selector": ".quick-input-list",
+        "declarations": "\n  line-height: 22px;\n"
+      },
+      {
+        "selector": ".quick-input-list .monaco-list-row",
+        "declarations": "\n  border-radius: 3px;\n"
+      }
+    ],
+    "source": "out/vs/workbench/workbench.desktop.main.css",
+    "runtimeCSS": ".quick-input-box input{padding:4px 6px;background:transparent!important}.quick-input-list .monaco-list-row.focused{border-radius:4px;padding:0!important}:host([variant=\"group\"]) .quick-input-list .monaco-list-row{border-radius:3px;background:transparent!important;color:inherit!important}.quick-input-box input{line-height:inherit;border:0}",
+    "captured": true,
+    "calibrated": true
+  },
+  {
+    "name": "Agent 辅助侧栏",
+    "group": "Agent 对话",
+    "note": "这里展示宿主侧栏的容器；建议卡和输入区的组合以整窗截图为准。",
+    "html": "<div class=\"monaco-workbench\"><div class=\"part auxiliarybar\" style=\"position:static;padding:14px;background:var(--vscode-sideBar-background);color:var(--vscode-sideBar-foreground)\">Agent 对话</div></div>",
+    "css": ".monaco-workbench .part{\n  box-sizing: border-box;\n  overflow: hidden;\n  border: none !important;\n}\n.monaco-workbench .part.auxiliarybar{\n  border-radius: 12px;\n  margin: 1px 6px 3px 3px;\n}\n.monaco-workbench .part.auxiliarybar::before{\n  content: \"\";\n  position: absolute;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n  border: 1px solid transparent;\n  background:\n    linear-gradient(\n      90deg,\n      rgba(255, 255, 255, 0.2) 0%,\n      rgba(255, 255, 255, 0.02) 41%,\n      rgba(255, 255, 255, 0.02) 68%,\n      rgba(255, 255, 255, 0.2) 100%);\n  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);\n  -webkit-mask-composite: xor;\n  border-image-slice: 1;\n  border-radius: 12px;\n  height: calc(100% - 10px);\n  width: calc(100% - 9px);\n  margin: 0px 2px 2px 2px;\n  pointer-events: none;\n}\n.monaco-workbench .part.auxiliarybar{\n  border-radius: 12px;\n}\n.monaco-workbench{\n  font-size: 13px;\n  line-height: 1.4em;\n  position: relative;\n  inset: 0;\n  z-index: 1;\n  overflow: hidden;\n  color: var(--vscode-foreground);\n}\n.monaco-workbench img{\n  border: 0;\n}\n.monaco-workbench label{\n  cursor: pointer;\n}\n.monaco-workbench a{\n  text-decoration: none;\n}\n.monaco-workbench p > a{\n  text-decoration: var(--text-link-decoration);\n}\n.monaco-workbench a:active{\n  color: inherit;\n  background-color: inherit;\n}\n.monaco-workbench input{\n  color: inherit;\n  font-family: inherit;\n  font-size: 100%;\n}\n.monaco-workbench table{\n  color: inherit;\n  font-size: inherit;\n}\n.monaco-workbench input::placeholder{\n  color: var(--vscode-input-placeholderForeground);\n}\n.monaco-workbench input::-webkit-input-placeholder{\n  color: var(--vscode-input-placeholderForeground);\n}\n.monaco-workbench input::-moz-placeholder{\n  color: var(--vscode-input-placeholderForeground);\n}\n.monaco-workbench textarea::placeholder{\n  color: var(--vscode-input-placeholderForeground);\n}\n.monaco-workbench textarea::-webkit-input-placeholder{\n  color: var(--vscode-input-placeholderForeground);\n}\n.monaco-workbench textarea::-moz-placeholder{\n  color: var(--vscode-input-placeholderForeground);\n}\n.monaco-workbench select{\n  font-family: inherit;\n  appearance: none;\n  -webkit-appearance: none;\n  -moz-appearance: none;\n  border: 1px solid;\n}\n.monaco-workbench [tabindex=\"0\"]:focus{\n  outline-width: 0px;\n}\n.monaco-workbench [tabindex=\"-1\"]:focus{\n  outline-width: 1px;\n  outline-style: solid;\n  outline-offset: -1px;\n  outline-color: var(--vscode-focusBorder);\n  opacity: 1;\n}\n.monaco-workbench input[type=checkbox]:focus{\n  outline-offset: 2px;\n}\n.monaco-workbench [tabindex=\"0\"]:active{\n  outline: 0 !important;\n}",
+    "rules": [
+      {
+        "selector": ".monaco-workbench .part",
+        "declarations": "\n  box-sizing: border-box;\n  overflow: hidden;\n  border: none !important;\n"
+      },
+      {
+        "selector": ".monaco-workbench .part.auxiliarybar",
+        "declarations": "\n  border-radius: 12px;\n  margin: 1px 6px 3px 3px;\n"
+      },
+      {
+        "selector": ".monaco-workbench .part.auxiliarybar::before",
+        "declarations": "\n  content: \"\";\n  position: absolute;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n  border: 1px solid transparent;\n  background:\n    linear-gradient(\n      90deg,\n      rgba(255, 255, 255, 0.2) 0%,\n      rgba(255, 255, 255, 0.02) 41%,\n      rgba(255, 255, 255, 0.02) 68%,\n      rgba(255, 255, 255, 0.2) 100%);\n  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);\n  -webkit-mask-composite: xor;\n  border-image-slice: 1;\n  border-radius: 12px;\n  height: calc(100% - 10px);\n  width: calc(100% - 9px);\n  margin: 0px 2px 2px 2px;\n  pointer-events: none;\n"
+      },
+      {
+        "selector": ".monaco-workbench .part.auxiliarybar",
+        "declarations": "\n  border-radius: 12px;\n"
+      },
+      {
+        "selector": ".monaco-workbench",
+        "declarations": "\n  font-size: 13px;\n  line-height: 1.4em;\n  position: relative;\n  inset: 0;\n  z-index: 1;\n  overflow: hidden;\n  color: var(--vscode-foreground);\n"
+      },
+      {
+        "selector": ".monaco-workbench img",
+        "declarations": "\n  border: 0;\n"
+      },
+      {
+        "selector": ".monaco-workbench label",
+        "declarations": "\n  cursor: pointer;\n"
+      },
+      {
+        "selector": ".monaco-workbench a",
+        "declarations": "\n  text-decoration: none;\n"
+      },
+      {
+        "selector": ".monaco-workbench p > a",
+        "declarations": "\n  text-decoration: var(--text-link-decoration);\n"
+      },
+      {
+        "selector": ".monaco-workbench a:active",
+        "declarations": "\n  color: inherit;\n  background-color: inherit;\n"
+      },
+      {
+        "selector": ".monaco-workbench input",
+        "declarations": "\n  color: inherit;\n  font-family: inherit;\n  font-size: 100%;\n"
+      },
+      {
+        "selector": ".monaco-workbench table",
+        "declarations": "\n  color: inherit;\n  font-size: inherit;\n"
+      },
+      {
+        "selector": ".monaco-workbench input::placeholder",
+        "declarations": "\n  color: var(--vscode-input-placeholderForeground);\n"
+      },
+      {
+        "selector": ".monaco-workbench input::-webkit-input-placeholder",
+        "declarations": "\n  color: var(--vscode-input-placeholderForeground);\n"
+      },
+      {
+        "selector": ".monaco-workbench input::-moz-placeholder",
+        "declarations": "\n  color: var(--vscode-input-placeholderForeground);\n"
+      },
+      {
+        "selector": ".monaco-workbench textarea::placeholder",
+        "declarations": "\n  color: var(--vscode-input-placeholderForeground);\n"
+      },
+      {
+        "selector": ".monaco-workbench textarea::-webkit-input-placeholder",
+        "declarations": "\n  color: var(--vscode-input-placeholderForeground);\n"
+      },
+      {
+        "selector": ".monaco-workbench textarea::-moz-placeholder",
+        "declarations": "\n  color: var(--vscode-input-placeholderForeground);\n"
+      },
+      {
+        "selector": ".monaco-workbench select",
+        "declarations": "\n  font-family: inherit;\n  appearance: none;\n  -webkit-appearance: none;\n  -moz-appearance: none;\n  border: 1px solid;\n"
+      },
+      {
+        "selector": ".monaco-workbench [tabindex=\"0\"]:focus",
+        "declarations": "\n  outline-width: 0px;\n"
+      },
+      {
+        "selector": ".monaco-workbench [tabindex=\"-1\"]:focus,\n.monaco-workbench .synthetic-focus,\n.monaco-workbench select:focus,\n.monaco-workbench input[type=button]:focus,\n.monaco-workbench input[type=text]:focus,\n.monaco-workbench button:focus,\n.monaco-workbench textarea:focus,\n.monaco-workbench input[type=search]:focus,\n.monaco-workbench input[type=checkbox]:focus",
+        "declarations": "\n  outline-width: 1px;\n  outline-style: solid;\n  outline-offset: -1px;\n  outline-color: var(--vscode-focusBorder);\n  opacity: 1;\n"
+      },
+      {
+        "selector": ".monaco-workbench input[type=checkbox]:focus",
+        "declarations": "\n  outline-offset: 2px;\n"
+      },
+      {
+        "selector": ".monaco-workbench [tabindex=\"0\"]:active,\n.monaco-workbench [tabindex=\"-1\"]:active,\n.monaco-workbench select:active,\n.monaco-workbench input[type=button]:active,\n.monaco-workbench input[type=checkbox]:active",
+        "declarations": "\n  outline: 0 !important;\n"
+      }
+    ],
+    "source": "out/vs/workbench/workbench.desktop.main.css",
+    "runtimeCSS": ".part.auxiliarybar{padding:0!important}",
+    "captured": true,
+    "calibrated": true
+  },
+  {
+    "name": "IDE 与 Space 切换",
+    "group": "导航与选择",
+    "note": "标题栏中的工作模式切换。整窗实测覆盖 IDE 模式。",
+    "html": "<div class=\"title-tab-toggle\"><div class=\"toggle-container\"><div class=\"toggle-slider\"><div class=\"slider-text\">IDE</div></div><div class=\"toggle-content\"><div class=\"right-content\"><div class=\"text\">Space</div></div></div></div></div>",
+    "css": ".text{\n    color: var(--vscode-editorCodeLens-foreground);\n    text-wrap: nowrap;\n    font-size: 11px;\n    line-height: 11px;\n    margin: 0 4px;\n  }\n.title-tab-toggle{\n  -webkit-app-region: no-drag !important;\n  position: relative;\n  display: flex;\n  align-items: center;\n}\n.title-tab-toggle .toggle-container{\n  position: relative;\n  width: 110px;\n  height: 25px;\n  border-radius: 8px;\n  background-color: var(--vscode-titleTab-inactive-background);\n  cursor: pointer;\n  transition: background-color 0.3s ease;\n  display: flex;\n  align-items: center;\n  padding: 0 8px;\n  overflow: hidden;\n  box-sizing: border-box;\n}\n.title-tab-toggle .toggle-container .toggle-slider{\n  position: absolute;\n  top: 2px;\n  left: 2px;\n  width: 55px;\n  height: 21px;\n  box-sizing: border-box;\n  border-radius: 8px;\n  background: var(--vscode-titleTab-ide-slider-background);\n  border: 1px solid rgba(255, 255, 255, 0.1);\n  transition: transform 0.3s ease, background 0.3s ease;\n  z-index: 2;\n  overflow: hidden;\n}\n.title-tab-toggle .toggle-container .toggle-slider::before{\n  content: \"\";\n  position: absolute;\n  top: 0;\n  left: 0;\n  right: 0;\n  height: 50%;\n  background:\n    linear-gradient(\n      180deg,\n      rgba(255, 255, 255, 0.1),\n      rgba(255, 255, 255, 0) 100%);\n  pointer-events: none;\n}\n.title-tab-toggle .toggle-container .toggle-slider .slider-text{\n  position: absolute;\n  left: 50%;\n  top: 50%;\n  transform: translate(-50%, -50%);\n  font-size: 12px;\n  line-height: 1;\n  white-space: nowrap;\n  color: var(--vscode-titleTab-slider-foreground);\n}\n.title-tab-toggle .toggle-container .toggle-content{\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  width: 100%;\n  position: relative;\n  z-index: 1;\n  pointer-events: none;\n}\n.title-tab-toggle .toggle-container .toggle-content .right-content{\n  display: flex;\n  align-items: center;\n  transition: opacity 0.3s ease, transform 0.3s ease;\n  opacity: 1;\n  transform: translateX(0);\n  min-width: 0;\n}\n.title-tab-toggle .toggle-container .toggle-content .right-content{\n  justify-content: flex-end;\n  margin-right: 5px;\n  margin-left: auto;\n}\n.title-tab-toggle .toggle-container .toggle-content .text{\n  font-size: 12px;\n  line-height: 1;\n  white-space: nowrap;\n}\n.title-tab-toggle .toggle-container .toggle-content .right-content .text{\n  color: var(--vscode-titleTab-inactive-foreground);\n}",
+    "rules": [
+      {
+        "selector": ".text",
+        "declarations": "\n    color: var(--vscode-editorCodeLens-foreground);\n    text-wrap: nowrap;\n    font-size: 11px;\n    line-height: 11px;\n    margin: 0 4px;\n  "
+      },
+      {
+        "selector": ".title-tab-toggle",
+        "declarations": "\n  -webkit-app-region: no-drag !important;\n  position: relative;\n  display: flex;\n  align-items: center;\n"
+      },
+      {
+        "selector": ".title-tab-toggle .toggle-container",
+        "declarations": "\n  position: relative;\n  width: 110px;\n  height: 25px;\n  border-radius: 8px;\n  background-color: var(--vscode-titleTab-inactive-background);\n  cursor: pointer;\n  transition: background-color 0.3s ease;\n  display: flex;\n  align-items: center;\n  padding: 0 8px;\n  overflow: hidden;\n  box-sizing: border-box;\n"
+      },
+      {
+        "selector": ".title-tab-toggle .toggle-container .toggle-slider",
+        "declarations": "\n  position: absolute;\n  top: 2px;\n  left: 2px;\n  width: 55px;\n  height: 21px;\n  box-sizing: border-box;\n  border-radius: 8px;\n  background: var(--vscode-titleTab-ide-slider-background);\n  border: 1px solid rgba(255, 255, 255, 0.1);\n  transition: transform 0.3s ease, background 0.3s ease;\n  z-index: 2;\n  overflow: hidden;\n"
+      },
+      {
+        "selector": ".title-tab-toggle .toggle-container .toggle-slider::before",
+        "declarations": "\n  content: \"\";\n  position: absolute;\n  top: 0;\n  left: 0;\n  right: 0;\n  height: 50%;\n  background:\n    linear-gradient(\n      180deg,\n      rgba(255, 255, 255, 0.1),\n      rgba(255, 255, 255, 0) 100%);\n  pointer-events: none;\n"
+      },
+      {
+        "selector": ".title-tab-toggle .toggle-container .toggle-slider .slider-text",
+        "declarations": "\n  position: absolute;\n  left: 50%;\n  top: 50%;\n  transform: translate(-50%, -50%);\n  font-size: 12px;\n  line-height: 1;\n  white-space: nowrap;\n  color: var(--vscode-titleTab-slider-foreground);\n"
+      },
+      {
+        "selector": ".title-tab-toggle .toggle-container .toggle-content",
+        "declarations": "\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  width: 100%;\n  position: relative;\n  z-index: 1;\n  pointer-events: none;\n"
+      },
+      {
+        "selector": ".title-tab-toggle .toggle-container .toggle-content .left-content,\n.title-tab-toggle .toggle-container .toggle-content .right-content",
+        "declarations": "\n  display: flex;\n  align-items: center;\n  transition: opacity 0.3s ease, transform 0.3s ease;\n  opacity: 1;\n  transform: translateX(0);\n  min-width: 0;\n"
+      },
+      {
+        "selector": ".title-tab-toggle .toggle-container .toggle-content .right-content",
+        "declarations": "\n  justify-content: flex-end;\n  margin-right: 5px;\n  margin-left: auto;\n"
+      },
+      {
+        "selector": ".title-tab-toggle .toggle-container .toggle-content .text",
+        "declarations": "\n  font-size: 12px;\n  line-height: 1;\n  white-space: nowrap;\n"
+      },
+      {
+        "selector": ".title-tab-toggle .toggle-container .toggle-content .right-content .text",
+        "declarations": "\n  color: var(--vscode-titleTab-inactive-foreground);\n"
+      }
+    ],
+    "source": "out/vs/workbench/workbench.desktop.main.css",
+    "runtimeCSS": ":host([theme=light]) .toggle-container{background:#f5f5f5;color:rgba(51,51,51,.6)}.toggle-container{line-height:22px}",
+    "captured": true,
+    "calibrated": true
+  }
+]

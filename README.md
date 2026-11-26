@@ -1,8 +1,20 @@
+# 码道设计系统 · 安装包实测版
+
+GitHub Pages 根地址现在发布的是 **从安装包抽取的码道客户端（CodeArts 0.2.3）与码道 IDE（CodeArts Agent 26.11.300）设计系统**：
+
+- **在线查看**：<https://vinniechenyu.github.io/CodeArts-Design-System/>
+- 入口 `index.html`；数据在 `library/data.js`，客户端变量 `client/tokens.css`，IDE 主题 `ide/*_codeArts.json`
+- 每个数值的出处与覆盖范围见站内「来源与口径」页；实屏核对记录见 `实屏核对.md`
+
+下方的 **码道 Desktop & Web 设计系统 v1.4** 原样保留，入口为 `design-system.html`。
+
+---
+
 # 码道 Desktop & Web 设计系统 v1.4
 
 面向 **Agent 工作台** 的设计系统：独立客户端与 Web 端共享同一套 Token、状态模型与组件语义。
 
-> **在线查看**：<https://vinniechenyu.github.io/CodeArts-Design-System/>
+> **在线查看（v1.4）**：<https://vinniechenyu.github.io/CodeArts-Design-System/design-system.html>
 > **本地查看**：双击 **`design-system.html`**，无需安装任何东西。
 >
 > 它是整套系统的可视化目录，并内置**实时对比度核检**（切换主题会重算）。
